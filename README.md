@@ -1,5 +1,10 @@
 # Hierarchical Recursive Vortex (HRV)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24748125.svg)](https://doi.org/10.5281/zenodo.24748125)
+
+- **Preprint (Zenodo DOI)**: [`10.5281/zenodo.24748125`](https://doi.org/10.5281/zenodo.24748125) ([Zenodo Record](https://zenodo.org/records/24748125), Concept DOI: [`10.5281/zenodo.24748124`](https://doi.org/10.5281/zenodo.24748124))
+- **Full Raw Ablation Archive (`>50 MiB` JSONs for `v1`, `v2`, `v2.1`)**: Hosted permanently in `hierarchical_recursive_vortex_reproducibility_v2_1.tar.xz` on the Zenodo record above.
+
 > **Status (`2026-12-02`)**: Part I exact mathematical proofs (`HRV-T1`–`HRV-T6`), Part II closed multi-agent engines across **`HRV v1` (`120` runs)**, **`HRV v2` (`136` runs)**, and oracle-free **`HRV v2.1` (`136` runs + `fixed_18_ops` baseline + `68,570`-state exhaustive BFS ceiling proof)**, **`38/38` unit/resume/invariant tests**, and independent deterministic replay verifiers (`120/120` v1 + `136/136` v2 + `136/136` v2.1 full-state SHA-256 replays, `7,714/7,714` zero-oracle CRC-16 decodes with `0` false accepts) **completed and verified**.
 
 ## Relation to Paper 1 (*Inductive Closed Vortex*, ICV)

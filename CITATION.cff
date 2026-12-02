@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this preprint, code, or primary audit records, please cite it using the metadata below."
+type: software
+title: "Hierarchical Recursive Vortex: Primordial Nucleation, Bidirectional Hierarchy Genesis, and Cumulative Generative-Language Evolution in Closed Dynamical Systems"
+authors:
+  - family-names: "Maeda"
+    given-names: "Yusuke"
+doi: "10.5281/zenodo.24748125"
+url: "https://doi.org/10.5281/zenodo.24748125"
+repository-code: "https://github.com/AwakeningOS/hierarchical-recursive-vortex"
+license: "CC-BY-4.0"
+date-released: "2026-12-02"
+keywords:
+  - open-ended evolution
+  - closed dynamical systems
+  - norm-conserving dynamics
+  - evolutionary transitions in individuality
+  - library learning
+  - noisy directed acyclic graphs
+  - Hierarchical Recursive Vortex
