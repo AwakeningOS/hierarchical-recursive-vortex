@@ -1,0 +1,13 @@
+{
+  "ablations_sha256": "a147a759f9a4a0f46d31c29a86b2f25b8d87af6d7f2c3bae1895922ef98cece6",
+  "bequests": 1114,
+  "compound_knockouts": 3523,
+  "deterministic_state_replays": 136,
+  "eti_clamps": 4824,
+  "frozen_searches": 148896,
+  "intervals": 544,
+  "prebirth_snapshots": 26,
+  "receptor_decisions": 14995,
+  "resume_gate_sha256": "0d6d5d137ca01c589fc091efc398a6dda4ea783f1fa564cae8ed74123e2d5db4",
+  "runs": 136
+}

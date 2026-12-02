@@ -1,0 +1,21 @@
+test_common_bootstrap_and_single_removal (test_hrv_ablations.Ablations.test_common_bootstrap_and_single_removal) ... ok
+test_counterfactual_birth_and_retention (test_hrv_ablations.Ablations.test_counterfactual_birth_and_retention) ... ok
+test_dsl_causal_source_and_noisy_vote (test_hrv_ablations.Ablations.test_dsl_causal_source_and_noisy_vote) ... ok
+test_frozen_program_charge_and_arity (test_hrv_ablations.Ablations.test_frozen_program_charge_and_arity) ... ok
+test_empty_then_genesis (test_hrv_engine.Engine.test_empty_then_genesis) ... ok
+test_intervention_and_extended_frame_drift (test_hrv_engine.Engine.test_intervention_and_extended_frame_drift) ... ok
+test_receptor_requires_two_sources (test_hrv_engine.Engine.test_receptor_requires_two_sources) ... ok
+test_repeated_fusion_split_has_versioned_lineage_and_orthogonal_supports (test_hrv_engine.Engine.test_repeated_fusion_split_has_versioned_lineage_and_orthogonal_supports) ... ok
+test_cli_equivalence (test_hrv_resume.Resume.test_cli_equivalence) ... ok
+test_failed_publication_preserves_prior_state_and_rejects_tamper (test_hrv_resume.Resume.test_failed_publication_preserves_prior_state_and_rejects_tamper) ... ok
+test_cantor (test_hrv_theorems.Theory.test_cantor) ... ok
+test_every_ledger (test_hrv_theorems.Theory.test_every_ledger) ... ok
+test_genesis (test_hrv_theorems.Theory.test_genesis) ... ok
+test_locality (test_hrv_theorems.Theory.test_locality) ... ok
+test_projectors_and_lineage (test_hrv_theorems.Theory.test_projectors_and_lineage) ... ok
+test_reconvergence_and_frontier (test_hrv_theorems.Theory.test_reconvergence_and_frontier) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.676s
+
+OK

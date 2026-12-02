@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+checkpoints/
+*.zip
+codex_astra_hrv_msg.txt
+results/hrv_part2_ablations.json
+results/v2/hrv_v2_ablations.json
+results/v2_1/hrv_v2_1_ablations.json

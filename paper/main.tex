@@ -1,0 +1,503 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\title{\textbf{Hierarchical Recursive Vortex: Primordial Nucleation, Bidirectional Hierarchy Genesis,\\
+and Cumulative Generative-Language Evolution in Closed Dynamical Systems}}
+
+\author{Yusuke Maeda}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Can an autonomous dynamical system operating without external inputs, supervisory targets, or exogenous resource injections spontaneously nucleate organized agents from a vortex-free initialized fluid state, build bidirectional hierarchies, transmit error-corrected control across deep chains under a conserved quadratic budget, and evolve a cumulative generative language across ancestral turnover? A companion paper, \emph{Inductive Closed Vortex}~\cite{maeda2026}, established impossibility bounds for fixed-time choice multiplicity and stationary-measure dimension invariance, proved reachable-dimension growth in a discrete-time spotlight automaton, and showed in continuous hybrid dynamics (\texttt{ICV}) that solitary bounded self-rewriting altered operators on $6/8$ mid-run snapshots yet failed to surpass frozen ($75/640$ vs.\ $87/640$) or random ($89/640$) controls.
+
+Separating (a) continuous quadratic budget conservation $E_0 = \|\Phi(t)\|_2^2 + R_f(t) + \sum_v R_v(t)$ across physical field modes and non-negative reserves from unmodeled discrete storage of macro libraries, versioned lineage tags, and arbitrary-precision rationals, and (b) continuous physical field dynamics from the 7-operator (\texttt{v1}) and 18-operator (\texttt{v2}/\texttt{v2.1}) \texttt{Cell -> Cell} DSLs---which operate as \textbf{controlled synthetic bit-register skill benchmarks} coupled back to $\Phi$ strictly via scalar \texttt{last\_quality} rather than directly mutating physical projectors, $\mathcal{G}_t$, or \texttt{World.fission()} (direct physical compilation is deferred to \texttt{HRV v3})---we formulate \textbf{Hierarchical Recursive Vortex} (\texttt{HRV v1}, \texttt{HRV v2}, and oracle-free \texttt{HRV v2.1}). Analytically, we prove five theorems: (\textbf{Theorem~\ref{thm:algebra}}, \texttt{HRV-T1/T2}) mutually orthogonal elementary and nested containment projectors ($N_u N_v = \sum_{a \in D(u) \cap D(v)} A_a$) under Lax--Kato and Cayley unitary frame transport, strictly acyclic versioned lineage ($2e-1 \to 2e$), and exact global quadratic ledger conservation ($127/144$ across all seven transition types); (\textbf{Theorem~\ref{thm:genesis}}, \texttt{HRV-T6}) spontaneous logistic circulation concentration $\dot{u} = 2au(M-u)$ from a vortex-free initialized fluid state at exact nucleation times $1 + \ln 9$ and $1 + \ln 27$ ($1.58 \times 10^{-92}$ ODE defect), followed by bottom-up reserve pooling into coordinator \texttt{super} ($E_0 = 9/4$); (\textbf{Theorem~\ref{thm:depth}}, \texttt{HRV-T3}) unbounded vortex count and depth ($64$ vertices, reserve $1/65$) via telescoping allocation $b_j = W/[j(j+1)]$, reaching $[0,1] \times \mathbb{T}^n$ under a ternary Cantor map ($8/8$ rational two-birth fibers) and $\mathbb{T}^n$ under a single-point birth relation; (\textbf{Theorem~\ref{thm:return}}, \texttt{HRV-T4}) causal locality bounds ($k < L$) paired with depth-independent $2\sqrt{B}$ upward return ($L \in \{1,3,16,128\}$); and (\textbf{Theorem~\ref{thm:noise}}, \texttt{HRV-T5}) deterministic $\sigma < D/2$ and disjoint 3-majority $p < 1/6$ noise thresholds ($u_* = \sqrt{(3b-2)/b^3}$), cut-reset Markov decay $I(X; Y_L) \le H(X)(1 - (2p)^{dW})^L$ for a uniform binary source (\texttt{collapsed\_64} $= 0.4875$), and single-discovery logarithmic bundles $w = \lceil \log(L/\delta)/(2\gamma^2) \rceil$ backed by polynomial quiescent banks $6B_q/(\pi^2 j^2)$ with exact clock $T(L,\delta) = 4L\lceil w/m \rceil + w + 1$ ($w = 5{,}969$, $11{,}945{,}970$ ticks at $L = 1{,}000, p = 0.10, \delta = 10^{-3}$).
+
+Empirically, a $120$-run diagnostic matrix (\texttt{HRV v1}, max drift $1.44 \times 10^{-14}$, $120/120$ replays) confirms lateral diversification ($2.74\times$ environmental SD vs.\ $55.99\%$ sync collapse), metabolic recycling ($82.5\%$ vs.\ $10.1\%$ survival), 4-criteria causal coordinator-selection gates ($3/221$ passing with $+58.03$ MDL bits vs.\ $-156.38$ bits under correlation-only fusion), and majority-vote router selection ($3/7$ explicit \texttt{vote} routers), while isolating four bottlenecks. Resolving all four in \texttt{HRV v2} ($136$ runs, max drift $1.95 \times 10^{-14}$, $148{,}896$ searches, $3{,}523$ knockouts) achieves $5.62/8$ capabilities ($1.00/8$ cross-lineage, $84.3\%$ survival, beating \texttt{no\_bequest} $4.38/8$, \texttt{fixed\_hierarchy} $4.50/8$, and \texttt{random\_macro} $2.00/8$) and $92.6\%$ 16D predictive-receptor MSE reduction ($0.001870$ vs.\ $0.025608$ in \texttt{cov\_only\_U}). Eliminating \texttt{HRV v2}'s leaf-only upward-transfer oracle in \textbf{\texttt{HRV v2.1}} ($136$ runs, $136/136$ replays, $7{,}714/7{,}714$ zero-oracle \textbf{CRC-16-CCITT} AST+lineage packet replays with $0$ false accepts, $38/38$ unit tests) realistically lowers per-attempt uncoded packet survival at $p=0.10$ from $28.8\%$ to $6.1\%$ ($32/521$ across $46\text{--}206$ bit packets in \texttt{full\_v2\_1}, $0/634$ in \texttt{no\_repair\_primitives}, $233/233$ in \texttt{noise\_free\_training}) with $0$ standalone qualified upward capability expansions, while \texttt{full\_v2\_1} reaches $5.38/8$ capabilities ($82.7\%$ of the $6.50/8$ reachable ceiling proved by exhaustive $68{,}570$-state BFS and matching zero-search \texttt{fixed\_18\_ops} at $241/256 = 94.14\%$), showing consistent $8/8$-seed dominance (unadjusted exploratory $p=0.0078125$, Bonferroni $p_{\mathrm{adj}}=0.125$ across $16$ comparisons) over \texttt{flat\_primitives\_only} ($8\text{--}0\text{--}0$ caps; $6\text{--}0\text{--}2, p=0.0312$ offspring FLC), \texttt{random\_macro} ($8\text{--}0\text{--}0$ caps; $6\text{--}0\text{--}2, p=0.0312$ FLC), and 16D predictive-receptor MSE over \texttt{cov\_only\_U} ($8\text{--}0\text{--}0$), \texttt{random\_axis\_U} ($8\text{--}0\text{--}0$), and \texttt{fixed\_U} ($7\text{--}0\text{--}1, p=0.0156$), whereas individual structural ablations are directional but non-significant at $n=8$ seeds.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+
+Autonomous dynamical systems deprived of external inputs, supervisory signals, and exogenous energy injections must generate state trajectories, new degrees of freedom, inter-agent couplings, and search heuristics purely from internal state. A companion monograph, \emph{Inductive Closed Vortex}~\cite{maeda2026}, proved that piecewise locally Lipschitz deterministic evolution from an $m$-dimensional smooth manifold satisfies $\dim_{\mathrm{H}} R_t \le m$, deterministic $b$-bit initial ensembles satisfy $b \ge k\log_2 Q$ for fixed-time alternatives, and global invariant probability measures freeze dimension from $t = 0$. Inside those bounds, continuous-hybrid \texttt{ICV} produced causally active autonomous pairs altering the generator up to $1.527$; yet adding a bounded self-rewriting grammar altered trajectories on $6/8$ mid-run snapshots without surpassing frozen ($75/640$ vs.\ $87/640$) or isotropic random ($89/640$) controls. Experience-driven improvement of generative capability remained open.
+
+Solitary single-lineage updating hits an architectural ceiling: a lone assembly cannot partition exploration across independent histories, abstract distinct subsystem routines asynchronously, integrate into multi-scale individuals, bequeath validated skills across ancestral mortality, or distill multi-lineage abstractions. Moving to a closed multi-agent hierarchy poses four linked requirements: (1) spontaneous nucleation of localized vortices from a vortex-free field plus bidirectional fission and bottom-up integration without double-counting norm; (2) explicit communication geometry and noise bounds enabling deep descendants to restore symbolic corrections at an ancestor within finite energy; (3) inheritance of validated abstractions across metabolic dissolution; and (4) counterfactual meta-filtering separating causal dynamics and reusable subtrees from high-variance observational decoys and random bloat.
+
+We model this setting as a closed hierarchical universe evolving across states
+\[
+  \mathcal{U}_t = \big(\Phi(t),\; R_f(t),\; \mathcal{V}_t,\; \mathcal{C}_t,\; \mathcal{L}_t,\; \mathcal{G}_t,\; \{V_v(t)\}_{v \in \mathcal{V}_t}\big),
+\]
+comprising physical Hilbert state $\Phi(t)$ (isometrically embedded into larger finite spaces as structural rank grows), unallocated fluid reserve $R_f(t) \ge 0$, active vortex index set $\mathcal{V}_t$, rooted containment forest $\mathcal{C}_t$, versioned event-height lineage DAG $\mathcal{L}_t$, signed lateral coupling graph $\mathcal{G}_t$, and living vortex states
+\[
+  V_v(t) = \big(P_v^{\mathrm{core}}(t),\; P_v^{\mathrm{act}}(t),\; R_v(t),\; J_v(t),\; G_v(t),\; \mathcal{E}_v(t),\; U_v(t),\; \mathrm{parent}(v),\; \mathrm{line}(v),\; w_v^{\mathrm{wire}}(t)\big).
+\]
+Throughout, we enforce two strict scope boundaries. First, we separate exact \textbf{continuous quadratic conservation} across physical coordinates and non-negative reserves,
+\[
+  E_0 = \|\Phi(t)\|_2^2 + R_f(t) + \sum_{v \in \mathcal{V}_t} R_v(t),
+\]
+from unmodeled discrete storage costs for syntactic macro libraries, lineage provenance arrays, online residual histories, and arbitrary-precision rationals (imposing a uniform positive floor $e_* > 0$ per discrete symbol against $E_0$ would immediately bound discrete capacity at $E_0 / e_*$). Second, in \texttt{HRV v1}, \texttt{HRV v2}, and \texttt{HRV v2.1}, the typed 7-operator (\texttt{v1}) and 18-operator (\texttt{v2}/\texttt{v2.1}) \texttt{Cell -> Cell} DSLs are \textbf{controlled synthetic bit-register skill benchmarks} coupled back to the physical modal field $\Phi(t)$ strictly via scalar \texttt{last\_quality} (modulating resource harvesting and rotation feedback); DSL operators such as \texttt{bud} or \texttt{commit\_coop} do not directly modify physical projectors, $\mathcal{G}_t$, or \texttt{World.fission()}. Direct compilation of learned macros into physical skew-adjoint generators $J_v = A_v - A_v^\dagger$ and typed hybrid structural operations is the explicit open target of \textbf{\texttt{HRV v3}}.
+
+Section~\ref{sec:related} reviews related literature. Section~\ref{sec:exact} establishes Theorems~\ref{thm:algebra}--\ref{thm:depth} (\texttt{HRV-T1, T2, T6, T3}). Section~\ref{sec:return} proves Theorems~\ref{thm:return}--\ref{thm:noise} (\texttt{HRV-T4, T5}) on causal locality and finite-budget noisy upward signaling. Section~\ref{sec:arch} specifies the closed hybrid engines (\texttt{HRV v1}, \texttt{HRV v2}, and oracle-free \texttt{HRV v2.1}) alongside the four upgrades and CRC-16-CCITT AST+lineage codec. Section~\ref{sec:v1} audits the $120$-run \texttt{HRV v1} ablation matrix. Section~\ref{sec:v2} presents the $136$-run \texttt{HRV v2} counterfactual results, and Section~\ref{sec:v2_1} presents the $136$-run \texttt{HRV v2.1} Major Revision audit (zero-search \texttt{fixed\_18\_ops} baseline, per-seed capability matrix, paired exact sign tests, and honest CRC-16 channel telemetry). Section~\ref{sec:discussion} synthesizes limitations, \texttt{HRV v3} targets, reproducibility artifacts, and conclusions.
+
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Hierarchical turbulence, shell models, and dual cascades.}
+Since Onsager~\cite{onsager1949}, conservative 2D inviscid hydrodynamics has shown that dispersed vorticity condenses spontaneously into macro-scale vortices in negative-temperature regimes. Tree and dyadic shell models~\cite{biferale2003,katz2005} track nonlinear triadic cascades across geometric scales $2^n$, and multi-branch shell architectures~\cite{tuteri2026} simultaneously sustain forward enstrophy and inverse energy cascades. Those models fix tree topology and coupling coefficients externally rather than nucleating vortices endogenously, integrating cohorts bottom-up, or learning generative abstractions.
+
+\paragraph{Adaptive dynamical networks and state-dependent open-ended laws.}
+Adaptive dynamical networks~\cite{berner2023} co-evolve node dynamics $\dot{x}_v$ with edge weights $\dot{B}_{vu}$, revealing clustering, chimeras, and synchronization collapse (motivating our phase-repulsive $\mathcal{G}_t$ audit, \texttt{HRV-E1}). In open-ended evolution (OEE), Stepney~\cite{stepney2012} formulated meta-dynamical state-space expansion, Banzhaf et al.~\cite{banzhaf2016} separated variation, innovation, and emergence, and Adams et al.~\cite{adams2017a,adams2017b} studied state-dependent transition laws $G_{t+1} = \mathcal{E}(G_t, X_t)$ paired with external environments. While Langan's CTMU~\cite{langan2002} discusses reality verbally as a closed self-configuring language, it supplies no Hilbert-space state definition, No-Go theorems, conserved equations, or falsifiable experiments. \texttt{HRV} formalizes closed self-reorganization mathematically and tests every link via ablated counterfactuals.
+
+\paragraph{Compositional library learning and evolutionary individuality.}
+Reusing discovered subtrees began with Koza's ADFs and architecture-altering operations~\cite{koza1994,koza1995}, extended to wake-sleep Bayesian synthesis in \emph{DreamCoder}~\cite{ellis2021,ellis2023} and fast MDL top-down abstraction in \emph{Stitch}~\cite{bowers2023}. Rather than operating under practical search/timeout budgets on externally supplied task banks without coupling program execution and retention to a closed continuous-state conservation ledger, \texttt{HRV} generates internal survival and coalition tasks across closed vortices under full physical primitive energy accounting, preserving libraries across turnover via bequest and coalition merge. On individuality transitions, biological criteria~\cite{maynardsmith1995,west2015} and information/interventional frameworks~\cite{krakauer2020,hoel2013,hoel2017} motivate our projector-conserving ETI transition $\{V_1,\dots,V_k\} \to V_{\mathrm{new}}$ gated simultaneously by effective rank, MDL synergy, counterfactual clamp gain, and injury self-repair.
+
+\paragraph{Noisy computation and DAG broadcasting.}
+Reliable computation from noisy components traces to von Neumann~\cite{vonneumann1956}, with Hajek \& Weller~\cite{hajek1991} proving the tight $p < 1/6$ threshold for disjoint 3-majority formulas and Evans \& Schulman~\cite{evans1999} bounding noisy circuit signal decay. Root broadcasting on $b$-ary trees succeeds across all leaves iff $b(1-2p)^2 > 1$~\cite{evans2000}, whereas on layered DAGs with bounded fan-in, Makur, Mossel, \& Polyanskiy~\cite{makur2020} proved single-source survival requires both $p < 1/6$ and logarithmic layer growth $w = \Omega(\log L)$. Theorem~\ref{thm:noise} integrates these thresholds directly into quadratic budget $E_0$. Table~\ref{tab:related} summarizes this synthesis.
+
+\begin{table}[htbp]
+\centering
+\caption{Integration of prior theoretical traditions with specific \texttt{HRV} contributions.}
+\label{tab:related}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}p{0.28\textwidth}p{0.34\textwidth}p{0.38\textwidth}@{}}
+\toprule
+Dimension & Prior Literature & Specific Contribution in \texttt{HRV} \\
+\midrule
+Scale cascades & Onsager~\cite{onsager1949}; Biferale~\cite{biferale2003}; Katz \& Pavlovi\'c~\cite{katz2005}; Tuteri et al.~\cite{tuteri2026} & Logistic nucleation from vortex-free $\Phi(0)$ + bottom-up coordinator pooling (Thm.~\ref{thm:genesis}) \\
+Adaptive networks & Berner et al.~\cite{berner2023}; Stepney~\cite{stepney2012}; Banzhaf et al.~\cite{banzhaf2016}; Adams et al.~\cite{adams2017a,adams2017b}; Maeda~\cite{maeda2026} & Repulsive-offset $\mathcal{G}_t$ avoiding sync collapse + Lax--Kato projectors \& versioned DAG (Thms.~\ref{thm:algebra}, \ref{thm:depth}) \\
+Library learning & Koza~\cite{koza1994,koza1995}; Ellis et al.~\cite{ellis2021,ellis2023}; Bowers et al.~\cite{bowers2023} & Endogenous closed multi-lineage bequest + \emph{Stitch} MDL under uniform cost accounting (\texttt{HRV v2}) \\
+Causal ETI & Maynard Smith \& Szathm\'ary~\cite{maynardsmith1995}; West et al.~\cite{west2015}; Hoel~\cite{hoel2017}; Krakauer et al.~\cite{krakauer2020} & Norm-conserving orthoprojector ETI audited on 4 counterfactual criteria (\texttt{HRV-E3}) \\
+Noisy DAG return & von Neumann~\cite{vonneumann1956}; Hajek \& Weller~\cite{hajek1991}; Evans et al.~\cite{evans1999,evans2000}; Makur et al.~\cite{makur2020} & Polynomial quiescent banks $6B_q/(\pi^2 j^2)$ + $m$ lanes with exact clock $4L\lceil w/m\rceil+w+1$ (Thm.~\ref{thm:noise}) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Exact Mathematical Model: Projectors, Lineage, and Nucleation}
+\label{sec:exact}
+
+\subsection{Theorem 1 (\texttt{HRV-T1} \& \texttt{HRV-T2}): Moving Projectors, Versioned Lineage, and Quadratic Ledger}
+
+Let $\{\mathcal{H}_n\}$ be a sequence of finite-dimensional real or complex Hilbert spaces embedded isometrically upon rank expansion. A state specifies $\Phi \in \mathcal{H}_n$, non-negative reserves $R_f, \{R_v\}_{v\in\mathcal{V}}$, an orthogonal decomposition $I = P_f + \sum_{v \in \mathcal{V}} (P_v^{\mathrm{core}} + P_v^{\mathrm{act}})$, a rooted containment forest $\mathcal{C}$, a lineage graph $\mathcal{L}$, and a signed interaction graph $\mathcal{G}$. Write $D(v) \subseteq \mathcal{V}$ for $v$ and all its $\mathcal{C}$-descendants, $A_v = P_v^{\mathrm{core}} + P_v^{\mathrm{act}}$, and $N_v = \sum_{u \in D(v)} A_u$.
+
+\begin{theorem}[Moving Partition, Versioned Lineage Acyclicity, and Global Quadratic Ledger]
+\label{thm:algebra}
+Assume that on each continuous segment, skew-adjoint coefficients $K$ and $J$ are locally Lipschitz in the continuous state and locally bounded in time with prescribed histories or well-posed finite-memory updates, that all auxiliary non-field dynamics remain bounded on bounded time intervals (precluding finite-time blow-up of auxiliary states), and that an unambiguous discrete event rule triggers finitely many events on every bounded time interval. Then:
+\begin{enumerate}
+  \item \textbf{Nested containment algebra:} For all $u, v \in \mathcal{V}$, $N_u N_v = \sum_{a \in D(u) \cap D(v)} A_a$. Thus $N_v^2 = N_v = N_v^\dagger$, $N_u N_v = N_u$ for $u \in D(v)$, and disjoint subtrees yield $N_u N_v = 0$. A passive coordinator can satisfy $A_v = 0$ with $N_v \neq 0$.
+  \item \textbf{Lax--Kato and Cayley transport:} Solving $\dot{U} = KU$ ($U(0)=I$) and $\dot{\Phi} = J\Phi$ against $P_\alpha(t) = U(t)P_\alpha(0)U(t)^\dagger$ maintains unitarity $U^\dagger U = I$ and $\dot{P}_\alpha = [K, P_\alpha]$, preserving ranks, products, adjoints, and completeness. Internal $\operatorname{ran}(A_v)$ rotations commute with $A_v$ and preserve $\|A_v\Phi\|^2$ when $\Phi$ is fixed. For frozen $K$ and step $h \in \mathbb{R}$, $C_h = (I - \frac{h}{2}K)^{-1}(I + \frac{h}{2}K)$ is unitary with $\left.\frac{d}{dh}C_h\right|_{h=0} = K$.
+  \item \textbf{Versioned lineage DAG:} Numbering discrete events $e = 1, 2, \dots$ lexicographically by physical time and within-tick sequence, emitting fresh version $(v, e)$ for every output participant (including fluid when participating), and directing edges from consumed versions to $e$ and from $e$ to emitted versions renders $\mathcal{L}$ strictly acyclic under arbitrary sequences of nucleation, fission, integration, and dissolution (whereas unversioned vertex reuse induces immediate 2-cycles). Fission, sibling-antichain integration, and dissolution child-splicing preserve $\mathcal{C}$ as a forest independently of cycles in $\mathcal{G}$.
+  \item \textbf{Global quadratic ledger invariance:} Across all continuous skew segments and all seven discrete/continuous transitions (fluid evolution, nucleation, fission, lateral coupling, core/boundary rotation, pooling-and-funding, and dissolution),
+  \[
+    E = \|P_f\Phi\|^2 + R_f + \sum_{v \in \mathcal{V}} \Big(\|P_v^{\mathrm{core}}\Phi\|^2 + \|P_v^{\mathrm{act}}\Phi\|^2 + R_v\Big)
+      = \|\Phi\|^2 + R_f + \sum_{v \in \mathcal{V}} R_v
+  \]
+  is conserved identically.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+For (1), mutual orthogonality $A_a A_b = \delta_{ab} A_a$ yields $N_u N_v = \sum_{a \in D(u)} \sum_{b \in D(v)} A_a A_b = \sum_{a \in D(u) \cap D(v)} A_a$; setting $u = v$ gives idempotence and $A_a^\dagger = A_a$ gives self-adjointness, with containment and disjointness following directly from $D(u) \cap D(v)$.
+
+For (2), local Lipschitz continuity and boundedness yield finite-dimensional local existence and uniqueness on each stage. Since $(U^\dagger U)' = U^\dagger(K^\dagger + K)U = 0$ and $U(0) = I$, $U(t)$ remains on the compact unitary group, permitting interval continuation under bounded auxiliaries and clean gluing across finitely many non-accumulating discrete events (infinite Zeno accumulation would require an extra continuation law). Differentiating $P_\alpha = U P_\alpha(0) U^\dagger$ gives $[K, P_\alpha]$. For frozen skew-adjoint $K$, $(I \mp \frac{h}{2}K)$ commute and are normal adjoints of each other with eigenvalues off $0$, so $C_h^\dagger C_h = I$ and $\left.\frac{d}{dh}C_h\right|_{h=0} = K$.
+
+For (3), assign event $e$ integer height $2e - 1$ and each emitted version $(v, e)$ height $2e$ (initial versions height $0$). Every incoming edge to $e$ originates at $2e' < 2e - 1$ ($e' < e$) and every outgoing edge lands at $2e > 2e - 1$, making height strictly increasing along every directed path and precluding directed cycles of any length. Unversioned reuse creates a 2-cycle $a \to e_2 \to a$ whenever split members re-integrate or merge back. Each forest operation maintains unique parents and acyclicity in $\mathcal{C}$.
+
+For (4), orthogonality gives Pythagoras's equality between block norms and $\|\Phi\|^2$. Along continuous flows, $J^\dagger = -J$ ensures $\frac{d}{dt}\|\Phi\|^2 = 2\Re\langle \Phi, J\Phi\rangle = 0$ for any anti-adjoint-paired coupling graph $\mathcal{G}$, while moving projectors shift norms across partitions without changing the sum. Each discrete transition is a one-to-one subspace reassignment and non-negative reserve debit/credit (including isometric embedding with norm-squared $b$ funded by member reserves at integration), leaving $\|\Phi\|^2 + R_f + \sum_v R_v$ invariant.
+\end{proof}
+
+Table~\ref{tab:t2_ledger} records the exact rational ledger witness from \texttt{results/hrv\_part1\_theorems.json} ($\det C_h = 1$, nested rank $4$, exact total $127/144$).
+
+\begin{table}[htbp]
+\centering
+\caption{Exact rational global quadratic ledger across all seven continuous and structural transitions (\texttt{HRV-T2}).}
+\label{tab:t2_ledger}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llllr@{}}
+\toprule
+Operation & Fluid Field (\texttt{own}) & Vortex Fields (\texttt{own}) & Reserves ($R_f, \{R_v\}$) & Exact $E_0$ \\
+\midrule
+\texttt{fluid} & $55/144$ & --- & $R_f = 1/2$ & $127/144$ \\
+\texttt{nucleate} (\texttt{a}) & $25/144$ & \texttt{a}: $5/24$ & $R_f = 1/4,\; R_a = 1/4$ & $127/144$ \\
+\texttt{fission} (\texttt{a->b}) & $25/144$ & \texttt{a}: $5/144$, \texttt{b}: $25/144$ & $R_f = 1/4,\; R_a = 1/8,\; R_b = 1/8$ & $127/144$ \\
+\texttt{lateral} & $25/144$ & \texttt{a}: $15293/197136$, \texttt{b}: $25777/197136$ & $R_f = 1/4,\; R_a = 1/8,\; R_b = 1/8$ & $127/144$ \\
+\texttt{core\_and\_boundary} & $51529/242064$ & \texttt{a}: $15293/197136$, \texttt{b}: $30320161/331385616$ & $R_f = 1/4,\; R_a = 1/8,\; R_b = 1/8$ & $127/144$ \\
+\texttt{pool\_and\_fund} (\texttt{c}) & $51529/242064$ & \texttt{a,b} unchanged; \texttt{c}: $1/16$ & $R_f = 1/4,\; R_a = 3/32,\; R_b = 3/32,\; R_c = 0$ & $127/144$ \\
+\texttt{dissolve} (\texttt{c}) & $33329/121032$ & \texttt{a}: $15293/197136$, \texttt{b}: $30320161/331385616$ & $R_f = 1/4,\; R_a = 3/32,\; R_b = 3/32$ & $127/144$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Theorem 2 (\texttt{HRV-T6}): Spontaneous Nucleation from a Vortex-Free Initialized Fluid State}
+
+Take a vortex-free initialized fluid state ($\mathcal{V}_0 = \varnothing$; instantiated in simulation with four pre-partitioned 6D fluid patches) and consider a three-coordinate patch $(x,y,z)^\top \in \mathbb{R}^3$ with $a, \omega > 0$ under
+\[
+  J(x,y,z) = \begin{pmatrix} 0 & -\omega & axz \\ \omega & 0 & ayz \\ -axz & -ayz & 0 \end{pmatrix}, \qquad \dot{\Phi} = J(\Phi)\Phi.
+\]
+
+\begin{theorem}[Logistic Circulation Concentration and Bottom-Up Pooling]
+\label{thm:genesis}
+Set $u(t) = x(t)^2 + y(t)^2$ and $M = u(t) + z(t)^2$. Then:
+\begin{enumerate}
+  \item $\dot{M} = 0$, planar circulation satisfies $x\dot{y} - y\dot{x} = \omega u$, and $\dot{u} = 2au(M-u)$. Whenever $0 < u_0 < M$, the exact trajectory $u(t) = M / [1 + (M/u_0 - 1)e^{-2aMt}]$ crosses any threshold $c \in (\omega u_0, \omega M)$ of $\omega u$ at
+  \[
+    t_c = \frac{1}{2aM}\log\!\left[\left(\frac{M}{u_0} - 1\right)\frac{c}{\omega M - c}\right].
+  \]
+  \item Promoting the plane at $t_c + h$ ($h > 0$) preserves $\omega u > c$ for all $t \ge t_c + h$, and any norm-preserving disturbance keeping $0 < u < M$ flows back toward $M$. (At $u_0 = 0$ no nucleation occurs; at $a = 0$ rigid rotation concentrates nothing.)
+  \item On two independent patches ($M=1, a=1/2, \omega=1$, initial plane energies $1/4, 1/10$, fluid reserve $1/4$, threshold $3/4$, dwell $1$), nucleation occurs from $\mathcal{V}_0 = \varnothing$ at $t_0 = 1 + \ln 9$ (\texttt{v0}) and $t_1 = 1 + \ln 27$ (\texttt{v1}), each receiving reserve $1/8$. Pooling both reserves at $t_1 + 1$ forms coordinator \texttt{super} (\texttt{v0, v1} $\subset$ \texttt{super}) of elementary rank $1$, nested rank $5$, amplitude $1/2$, and invariant budget $E_0 = 9/4$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Expanding $J(\Phi)\Phi = (-\omega y + axz^2,\; \omega x + ayz^2,\; -a(x^2+y^2)z)^\top$ gives $\langle\Phi, J(\Phi)\Phi\rangle = 0$ ($\dot{M} = 0$), $x\dot{y} - y\dot{x} = \omega u$, and $\dot{u} = 2au(M-u)$. Integrating yields $u(t)$, $t_c$, persistence above $c$, and the recovery basin $0 < u < M$. Substituting $M=1, a=1/2, \omega=1, c=3/4, h=1$ gives $1+\ln 9 \approx 3.197224577336219$ and $1+\ln 27 \approx 4.295836866004329$; pooling $1/8 + 1/8 = 1/4$ into a fresh coordinator plane of amplitude $1/2$ inserts \texttt{super} above \texttt{v0, v1} with total budget $2 + 1/4 = 9/4$.
+\end{proof}
+
+At $90$ decimal digits (\texttt{results/hrv\_part1\_theorems.json}), exact ODE defects at promotion are $1.58203 \times 10^{-92}$ (\texttt{v0}) and $0.0$ (\texttt{v1}). Whether endogenous ETI filters select integration in noisy multi-vortex runs is tested empirically in Sections~\ref{sec:v1}--\ref{sec:v2}.
+
+\subsection{Theorem 3 (\texttt{HRV-T3}): Unbounded Hierarchy Depth and Reachable Dimension}
+
+Fixing reserve scale $W > 0$ on a founding vortex, allocate telescoping reserve slice $b_j = W/[j(j+1)]$ to each child $j$'s independent phase plane while transferring remaining tail reserve $W/(j+1)$ down the chain.
+
+\begin{theorem}[Unbounded Depth and Reachable Topological Dimension]
+\label{thm:depth}
+Under the telescoping schedule $b_j = W/[j(j+1)]$:
+\begin{enumerate}
+  \item At every finite step $n \ge 1$, $\sum_{j=1}^n b_j + W/(n+1) = W$, conserving $E_0$ while producing $n$ occupied phase circles along a chain of $n+1$ vertices and edge depth $n$ without upper bound.
+  \item Encoding $s \in [0,1]$ on an auxiliary semicircle $(\cos\pi s, \sin\pi s)$ and splitting $\{0,2\}$-ternary digits of the Cantor set $\mathcal{C}$ into odd/even binary expansions $(s', v)$ via continuous non-Lipschitz surjection $F: [0,1] \to [0,1]^2$ (affinely extended on gaps) updates $(s, \theta_j) \mapsto (s', 2\pi v \bmod 2\pi)$ per birth; varying $s_0 \in [0,1]$ yields reachable set homeomorphic to $[0,1] \times \mathbb{T}^n$ ($\dim_{\mathrm{top}} = n+1$). Omitting $F$ from one fixed point under an endogenous circle-valued birth relation yields $\mathbb{T}^n$ ($\dim_{\mathrm{top}} = n$).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Partial fractions yield $\sum_{j=1}^n \frac{1}{j(j+1)} = 1 - \frac{1}{n+1}$, giving unbounded count and depth under exact conservation. Uniqueness of $\{0,2\}$-ternary digits on $\mathcal{C}$, $2^{-k}$ binary closeness from $2k$-digit agreement, and vanishing gap lengths establish uniform continuity and surjectivity of $F: [0,1] \to [0,1]^2$. Backward preimage selection realizes any $(s_n, \eta_1, \dots, \eta_n) \in [0,1] \times \mathbb{T}^n$ from some $s_0 \in [0,1]$, while semicircle injectivity ($\pi s_n \in [0,\pi]$) and nonzero-radius circle recovery (plus inverse shear unwinding if coupled) prove injectivity. Compactness of $[0,1]\times \mathbb{T}^n$ into Hausdorff space completes the homeomorphism ($\dim_{\mathrm{top}} = n+1$), and restricting $s_0 = 0$ proves the relational $\mathbb{T}^n$ bound.
+\end{proof}
+
+Note that deterministic branching requires infinite precision in $s_0$ and breaks local Lipschitz regularity~\cite{maeda2026}. Exact rational verification in \texttt{results/hrv\_part1\_theorems.json} (\texttt{HRV-T3}) certifies a $64$-vertex chain (depth $63$, remaining reserve $1/65$) and all $8/8$ distinct rational preimages ($\{0, 27/2920, 2/9, 6083/26280, 27/40, 2187/2920, 323/360, 25523/26280\}$) realizing the two-birth binary grid $\{0, 1/2\}^3$.
+
+\section{Causal Return and Finite-Budget Noisy Restoration Bounds}
+\label{sec:return}
+
+\subsection{Theorem 4 (\texttt{HRV-T4}): Causal Locality and Depth-Independent Return}
+
+\begin{theorem}[Locality Speed Limit and Depth-Independent Upward Return]
+\label{thm:return}
+On a hierarchical chain of $L \ge 1$ edges under synchronous nearest-layer updates carrying a leaf signal packet of norm $\sqrt{B} > 0$ ($\pm\sqrt{B}$, or an empty packet reflected by a quiescent leaf sign):
+\begin{enumerate}
+  \item Root observables at $k < L$ steps depend only on the radius-$k$ root neighborhood and remain identical across $+$ vs.\ $-$ leaf states.
+  \item Sequential upward quarter-turns $(x_{\mathrm{parent}}, x_{\mathrm{child}}) \mapsto (x_{\mathrm{child}}, -x_{\mathrm{parent}})$ from leaf to root preserve quadratic norm identically and reach the root at $t = L$ with Euclidean separation $\|x_{\mathrm{root}}^+ - x_{\mathrm{root}}^-\|_2 = 2\sqrt{B}$, independent of $L$ (plus $L$ hops if a spotlight starts at the root).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+By induction on $k$, nodes at depth $r$ depend only on initial data within depth $\le r + k$; at $r = 0, k < L$, leaf depth $L$ is excluded. Sequential norm-preserving quarter-turns $(x_j, x_{j+1}) \mapsto (x_{j+1}, -x_j)$ from $j = L-1$ down to $j = 0$ (starting with empty parent slots $x_j = 0$) move the child signal $x_{j+1}$ into the parent slot $x_j$ \emph{without sign inversion}, so $\pm\sqrt{B}$ arrives directly in the root slot at step $L$, yielding separation $2\sqrt{B}$ independent of $L$, which a controlled core rotation records into the root core.
+\end{proof}
+
+Exact rational verification confirms \texttt{first\_difference} $= L$ and \texttt{separation} $= 1$ (at $B = 1/4$) across $L \in \{1, 3, 16, 128\}$.
+
+\subsection{Theorem 5 (\texttt{HRV-T5}): Noise Thresholds, Reset Collapse, and Logarithmic Bundles under $E_0$}
+
+\begin{theorem}[Finite-Budget Noisy Upward Restoration Bounds]
+\label{thm:noise}
+Under conserved total quadratic budget $E_0$:
+\begin{enumerate}
+  \item \textbf{Deterministic threshold:} Allocating $B_{\mathrm{spot}}$ across $w$ excited slots with sign values $\pm D/2$ ($D = 2\sqrt{B_{\mathrm{spot}}/w}$) enables zero-error hop restoration for perturbation norms $\sigma < D/2$, whereas at $\sigma = D/2$ input intervals share $0$ and preclude uniform zero-error decoding.
+  \item \textbf{Disjoint 3-majority witness trees:} Under independent $\mathrm{BSC}(p)$ wires ($0 \le p \le 1/2$) and reliable $\mathrm{MAJ}_3$ gates, layer error $q_k$ follows $q_{k+1} = F(q_k) := H(p + bq_k)$ ($H(r) = 3r^2 - 2r^3$, $b = 1 - 2p$), or $u^+ = \frac{3}{2}bu - \frac{1}{2}b^3u^3$ in bias $u = 1 - 2q$. Any positive bias converges monotonically to $u_* = \sqrt{(3b-2)/b^3} > 0$ when $p < 1/6$ and decays to $0$ ($q_k \to 1/2$) whenever $p \ge 1/6$.
+  \item \textbf{Bounded-width cut-reset decay:} Any depth-$L$ layered relay of width $\le W$, wire fan-in $\le d$ over $\mathrm{BSC}(p)$ ($0 < p < 1/2$), no cut-bypassing side channel, and a \textbf{uniform (fair) binary source} $X \sim \mathrm{Bernoulli}(1/2)$ suffers full-cut reset probability $\ge a = (2p)^{dW}$, forcing
+  \[
+    I(X; Y_L) \le H(X)(1 - a)^L, \qquad P_e \ge \frac{1 - (1 - a)^L}{2}, \qquad W \ge \frac{\log[L/(-\log(1 - 2\delta))]}{d\log(1/(2p))}
+  \]
+  for $P_e \le \delta < 1/2$. Collapsing a bundle (\texttt{1->3->1}) yields hop error $h = H(p)$ and depth-$L$ error $[1 - (1 - 2h)^L]/2$.
+  \item \textbf{Logarithmic bundle under $E_0$ and exact clock:} Starting from one exact source bit across $L$ layers of $w$ reliable $\mathrm{MAJ}_3$ gates sampling three previous parents uniformly with replacement through $\mathrm{BSC}(p)$ ($0 < p < 1/6$), set $\alpha = (1 - u_*/\sqrt{3})/2$, $\gamma = \alpha - F(\alpha) > 0$, and take the smallest odd integer $w \ge \frac{\log(L/\delta)}{2\gamma^2}$. Then $P_e \le L e^{-2w\gamma^2} \le \delta$ (so a fixed schedule achieves $\le \delta$ on both source values by complement symmetry). Dividing $B_q + B_{\mathrm{spot}} \le E_0$ across polynomial quiescent weights $w_j = 6B_q/(\pi^2 j^2)$, two alternating $w$-sign banks, one tally phase register, and $m \ge 1$ active lanes ($4$ slots of norm $D/2$ each, $mD^2 \le B_{\mathrm{spot}}$) maintains total instantaneous energy $\le E_0$ with exact latency
+  \[
+    T(L, \delta) = 4L\left\lceil\frac{w}{m}\right\rceil + w + 1.
+  \]
+  (Exact quiescent sign reading, reliable $\mathrm{MAJ}_3$ voting, and discrete counter increments are idealized control operations outside $E_0$.) Under uniform additive read error $\varepsilon > 0$, guaranteed quiescent recall cuts off at $j < \sqrt{6B_q}/(\pi\varepsilon)$, and root packing capacity in $d$ real dimensions is bounded by $(1 + \sqrt{E_0}/\varepsilon)^d$ ($2d$ for complex).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Part (1) follows because $\pm D/2 + [-\sigma, \sigma]$ remain disjoint in sign iff $\sigma < D/2$. For (2), substituting $q = (1-u)/2$ into $F(q)$ gives $u^+ - u = u(\frac{3b-2}{2} - \frac{b^3}{2}u^2)$ with positive fixed point $u_* = \sqrt{(3b-2)/b^3}$ iff $b > 2/3$ ($p < 1/6$) and non-negative derivative $\frac{3}{2}b(1 - b^2u^2) \ge 0$ on $[0, 1]$, driving monotonic convergence to $u_*$ ($p < 1/6$) or $0$ ($p \ge 1/6$). For (3), decomposing each $\mathrm{BSC}(p)$ into identity w.p.\ $1 - 2p$ and an independent fair bit w.p.\ $2p$ makes an entire cut reset independently of $X$ w.p.\ $\ge (2p)^{dW} = a$, giving the contraction and minimum width $W$. For (4), conditioning on previous bundle error $x \le \alpha$ makes next-layer error count $\mathrm{Binomial}(w, F(x))$ ($F(x) \le \alpha - \gamma$) regardless of shared ancestors; Hoeffding and a union bound over $L$ layers yield $P_e \le L e^{-2w\gamma^2} \le \delta$. Charging $3$ read ticks and $1$ write tick across $\lceil w/m \rceil$ batches per layer plus $w + 1$ final readout ticks gives $T(L,\delta)$ with peak active plus quiescent energy $\le E_0$. Finally, $\sqrt{w_j} \le \varepsilon$ implies $j \ge \sqrt{6B_q}/(\pi\varepsilon)$, and sphere packing in radius $\sqrt{E_0} + \varepsilon$ yields $(1 + \sqrt{E_0}/\varepsilon)^d$.
+\end{proof}
+
+Table~\ref{tab:t5_certs} lists exact rational and 90-digit verified certificates from \texttt{results/hrv\_part1\_theorems.json}.
+
+\begin{table}[htbp]
+\centering
+\caption{Verified exact and 90-digit noisy restoration certificates (\texttt{HRV-T5}).}
+\label{tab:t5_certs}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lll@{}}
+\toprule
+Certificate & Parameters & Verified Value (\texttt{hrv\_part1\_theorems.json}) \\
+\midrule
+Deterministic sign separation & $D = 1,\; \sigma = 49/100$ & Endpoints $\{-99/100, -1/100, +1/100, +99/100\}$ \\
+Disjoint 3-tree recursion & $p \in \{1/10, 1/6, 1/5\}$, $1024$ layers & $q_{1024} = 0.058058\dots$ ($u_*^2 = 25/32$); $0.471403\dots \to 0.5$; $0.5$ \\
+Bounded-width cut reset & $p = 0.10, W = d = 3$; collapsed $L = 64$ & Single reset $(2p)^9 = 1/1953125$; \texttt{collapsed\_64} $= 0.4875$ \\
+Annealed count kernel ($L = 12$) & $p = 0.10, w \in \{1, 5, 15, 31\}$ & Error $= 0.249600, 0.145293, 0.025863, 0.002021$ ($\le 3.19 \times 10^{-90}$ defect) \\
+Logarithmic bundle ($p = 0.05$) & $L = 16,\; \delta = 0.01,\; m = 2$ & $w = 847$, $\gamma = 0.066004$, \texttt{error\_upper} $= 0.009978$, $T = 27{,}984$ ticks \\
+Logarithmic bundle ($p = 0.10$) & $L = 1000,\; \delta = 0.001,\; m = 2$ & $w = 5969$, $\gamma = 0.034021$, \texttt{error\_upper} $= 0.0009984$, $T = 11{,}945{,}970$ ticks \\
+Logarithmic bundle ($p = 0.15$) & $L = 64,\; \delta = 0.01,\; m = 2$ & $w = 162329$, $\gamma = 0.005196$, \texttt{error\_upper} $= 0.0099993$, $T = 20{,}940{,}570$ ticks \\
+Finite schedule witness & $E_0 = 2,\; L = 5,\; w = 17,\; m = 2$ & $T = 198$ ticks, $35$ quiescent slots, peak $1/2$, min reserve $0.6916$ \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\section{Closed Emergent HRV Architecture (\texttt{HRV v1}, \texttt{HRV v2}, and \texttt{HRV v2.1})}
+\label{sec:arch}
+
+\subsection{Shared Continuous--Discrete Engine}
+
+All three versions (\texttt{HRV v1}, \texttt{HRV v2}, and \texttt{HRV v2.1}) evolve a $24$-mode state $\Phi(0) \in \mathbb{R}^{24}$ from a vortex-free initialized fluid state ($\mathcal{V}_0 = \varnothing$) pre-partitioned into four $6$-mode patches sharing Dirichlet physical mass $0.56$ ($0.7$ nucleation triple, $0.28$ auxiliary pair, $0.02$ residual), unallocated pool $R_f(0) = 0.44$ ($E_0 = 1.0$), and orthogonal frame $Q(0) = I_{24}$. Across all three versions, the typed \texttt{Cell -> Cell} DSL is a \textbf{controlled synthetic bit-register skill benchmark} coupled back to $\Phi(t)$ strictly via each vortex's scalar \texttt{last\_quality} (modulating resource harvesting and rotation feedback); DSL ops such as \texttt{bud} or \texttt{commit\_coop} do not directly mutate physical projectors, $\mathcal{G}_t$, or \texttt{World.fission()} (direct physical compilation into skew-adjoint generators $J_v = A_v - A_v^\dagger$ is deferred to \texttt{HRV v3}). Each tick runs:
+\begin{enumerate}
+  \item \textbf{Modal flow and repulsive graph $\mathcal{G}_t$ (\texttt{HRV-E1}):} Unassigned fluid patches integrate $u^+ = M/[1+(M/u-1)e^{-3M}]$, cores/boundaries rotate conservatively via \texttt{pair\_turn}, and $\mathcal{G}_t$ weights parent-child ($0.16$) and lateral ($0.09$) couplings by phase-repulsive factor $\cos(\theta_j - \theta_i) - 0.25$, pruning lateral pairs below $\cos(\Delta\theta) < -0.55$, while Cayley column rotations and sign-fixed QR maintain $Q^\top Q = I$ within $10^{-13}$.
+  \item \textbf{Nucleation, fission, and metabolic upkeep (\texttt{HRV-E2}):} Fluid patches holding $u > 0.58M$ and positive spin for $3$ ticks nucleate into vortices with $0.65 \cdot \mathrm{share} \cdot R_f$. Every tick, bounded food $\min(R_f, 0.64 \cdot \mathrm{UPKEEP} \cdot |\mathcal{V}_t|)$ is shared proportionally to core energy and \texttt{last\_quality} against upkeep $\mathrm{UPKEEP}\cdot(1 + 0.04|\mathrm{act}|)$ ($\mathrm{UPKEEP} = 0.00065$); starving vortices ($\mathrm{age} \ge 6, R_v < \mathrm{UPKEEP}$) dissolve to parent/fluid while rich vortices trigger $0.42 R_v$ fission.
+  \item \textbf{4-Criteria causal coordinator-selection gate (\texttt{HRV-E3}):} Sibling pairs sharing $\ge 24$ ticks pass \texttt{audit\_pair()} only if: (i) $d_{\mathrm{eff}} > 1.12$ and coherence $< 0.97$; (ii) $\Delta L > 0$ after a $12$-bit coordinator overhead; (iii) $6$-step counterfactual coordinator clamp satisfies $\Delta Q_{\mathrm{causal}} = q_{\mathrm{on}} - q_{\mathrm{off}} > 10^{-5}$; and (iv) post-injury homeostasis recovery ($0.55\text{ rad}$ perturbation) satisfies $\mathrm{repair\_on} > \mathrm{repair\_off}$. Passing coalitions pool $0.22 R_v$ per member, split $50/50$ into coordinator core modes and reserve. (\texttt{HRV-E3} functions as a causal coordinator-selection gate whose MDL and repair metrics also serve as selection gates and whose negative-feedback coupling is built into the integrated model, distinct from full biological individuality with independent reproduction.)
+  \item \textbf{5-Criteria endogenous predictive receptor (\texttt{HRV-E5}):} On a chronological $2/3 : 1/3$ split, candidate $u_{\mathrm{cand}} \perp U_v$ requires 3-chunk persistence $> 0.65$, held-out feature-removal prediction utility $> 0.005$, \texttt{reserve} $\ge 0.001$, positive transfer across $\ge 2$ distinct senders, and strict held-out MDL bit reduction. Strictly, $U_v$ is an endogenous predictive receptor trained on the internal target $x_i + 0.35\,\mathrm{env} + 0.30\,\mathrm{act}_0$, where clamping removes a regression feature rather than physically intervening on the sender.
+  \item \textbf{Synthetic \texttt{Cell -> Cell} DSL search and atomic \texttt{--resume}:} Every $3$ ticks after burn-in (\texttt{BURN} $= 32$), vortices search under uniform budgets (macros pay all constituent primitive steps, ticks, and energy units) under wire flip noise $p = 0.10$, update learned routers $w_v^{\mathrm{wire}}$, and transmit outbox macros upward. Full state trajectories (including RNG state) serialize atomically via temporary file \texttt{fsync} + \texttt{os.replace}, gated by byte-exact mid-run \texttt{--resume} checks prior to full ablation runs.
+\end{enumerate}
+
+\subsection{Four Diagnostic Upgrades in \texttt{HRV v2} and Oracle-Free CRC-16 Revision in \texttt{HRV v2.1}}
+
+Diagnosing four specific failures in \texttt{HRV v1} ($t = 0..176$, $120$ runs) determined four architectural upgrades in \texttt{HRV v2} ($t = 0..224$, $136$ runs), followed by the oracle-free packet codec in \texttt{HRV v2.1} ($136$ runs):
+\begin{enumerate}
+  \item \textbf{Intergenerational library bequest and ETI merge (\texttt{HRV-E4, E7}):} Whereas \texttt{v1} discarded \texttt{grammar["macros"]} on dissolution, \texttt{v2/v2.1} bequeath validated macros (preserving \texttt{line} tags) to surviving $\mathcal{C}_t$-children, else to $\mathrm{parent}(v)$, else to the strongest $\mathcal{G}_t$ neighbor (capped at $M_{\max} = 20$), merge/share libraries upon ETI \texttt{integrate()}, track roots via \texttt{subtree\_min\_id}, and isolate inheritance via \texttt{no\_bequest}.
+  \item \textbf{18-Operator DSL and \emph{Stitch} MDL compression (\texttt{HRV-E4, E7}):} Expanding from $7$ primitives ($n=32$ bits, beam $3$) to $18$ non-redundant primitives across $5$ subsystems, $17$ registers ($n=256$ online / $320$ held-out), $8$ graded goals, uniform limits $\{300, 460, 460, 640\}$ with a compositional token depth cap of $10$ (where macros pay all constituent primitive executions and energy fairly, while \texttt{flat\_primitives\_only} at $1$ primitive/token is capped at $10$-primitive programs and multi-primitive macros legitimately extend primitive horizon per token depth; lifting the $10$-token cap for execution-budget-only primitive baselines is future work), and corpus-refactored MDL compression ($\Delta \mathrm{DL}_{\mathrm{corpus}} > 0$), cross-lineage synthesis requires \texttt{compound\_intervention} verification over two disjoint incomparable spans whose individual deletion drops quality below threshold. (This verifies dependence of the \emph{final program} on cross-lineage spans; rerunning evolution with mid-run bequest blocking remains future work.)
+  \item \textbf{16D structured decoy message space (\texttt{HRV-E5}):} Embedding $4$ true causal observables alongside $12$ higher-variance sinusoidal/noisy nuisance modes via per-seed orthogonal $Q_{\mathrm{mix}} \in O(16)$ with $d_{\max} = 5 \ll 16$ contrasts training-split predictive-residual proposals (\texttt{full\_v2} / \texttt{full\_v2\_1}, charging MDL on actual projected rank \texttt{extended.shape[1]+1}) directly against raw residual SVD (\texttt{cov\_only\_U}) and random orthogonal axes (\texttt{random\_axis\_U}).
+  \item \textbf{Adaptive meta-policy over a fixed 5-operator structural abstraction set (\texttt{HRV-E8}):} Replacing $3$ logistic weights $\theta \in \mathbb{R}^3$ with an adaptive meta-policy over $\Omega = \{\texttt{bigram\_compress}, \texttt{trigram\_compress}, \texttt{cross\_lineage\_splice}, \texttt{utility\_prune}, \texttt{goal\_bridge\_abstract}\}$ updated via \textbf{delayed utilization-and-budget-tracking credit} across $W_{\mathrm{credit}} = 6$ trials (comparing against acquisition-time proposal cost rather than per-probe counterfactual ablations, with $-0.35$ unused bloat penalty), paired with subsystem-preserving pruning above \texttt{SOFT\_MACRO\_CAP} $= 11$ (inventing new meta-operators is deferred to \texttt{HRV v3}), benchmarked against \texttt{fixed\_meta\_E} and \texttt{scalar\_meta\_E}.
+  \item \textbf{Oracle-free AST+lineage packet codec with CRC-16-CCITT (\texttt{HRV v2.1}, \texttt{CRITICAL-02}):} Whereas \texttt{HRV v2} encoded flattened leaves only (\texttt{dsl.encode}), checked \texttt{decoded = received == value}, and copied the sender's \texttt{tree} and \texttt{mdl\_gain}, \texttt{HRV v2.1} (\texttt{src/hrv\_v2\_1/codec.py}) serializes the entire nested AST and all lineage tags in a 5-bit symbol alphabet (\texttt{0..17} ops, \texttt{18} \texttt{OPEN\_NODE} + 4-bit lineage length $k$ + $k \times 6$-bit node IDs, \texttt{19} \texttt{CLOSE\_NODE}) with a 16-bit \textbf{CRC-16-CCITT} (\texttt{poly=0x1021, init=0xFFFF}). The receiver calls \texttt{deserialize\_macro(rx\_bits, width)} strictly from received bits with zero access to \texttt{tx\_bits}, \texttt{tree}, or sender \texttt{mdl\_gain}, installing \texttt{rx\_tree} with \texttt{mdl\_gain=0.0, origin\_op="transfer"} and dropping packets after \texttt{MAX\_RETRANSMITS} $= 4$ failed attempts. Non-upward transfer pathways in \texttt{v2.1}---top-down fission inheritance, dissolution bequest merge, ETI coalition merge, coordinator-to-member sharing, exact bit-width framing (\texttt{width}), and noiseless ACK/retry control---remain idealized direct operations (physical framing/ACK/bequest channels and variable-length codecs beyond \texttt{codec.py}'s 6-bit node ID / 4-bit lineage length / depth-16 / 18-leaf bounds are deferred to \texttt{HRV v3}).
+\end{enumerate}
+
+\section{Diagnostic Ablations in \texttt{HRV v1} ($120$ Runs)}
+\label{sec:v1}
+
+Across $8 \text{ seeds} \times 15 \text{ arms} = 120$ runs ($t = 0..176$; $43{,}464$ searches, $360$ transitions, $3{,}028$ ETI clamps, $9{,}464$ receptor audits, $120/120$ exact replays, and mid-run \texttt{--resume} match at $t = 53 \to 88$), worst ledger drift is $1.44 \times 10^{-14}$ (\texttt{unregulated\_sync}), partition error $\le 6.66 \times 10^{-16}$, and frame error $\le 1.33 \times 10^{-15}$ (Table~\ref{tab:v1_matrix}).
+
+\begin{table}[htbp]
+\centering
+\caption{Complete $15$-arm \texttt{HRV v1} ablation matrix ($8$ seeds per arm, $t = 0..176$; cross-lineage capabilities $= 0/8$ across every arm).}
+\label{tab:v1_matrix}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrrrrrr@{}}
+\toprule
+Arm & Max Drift & State Div & Env SD & Sync Col & Nov & Viab Surv & ETI Acc/Aud & $U$ Dim & Pred MSE & D-4 Hit & D-32 Hit & Caps (/6) & ZR (/8) & Child $Q$ \\
+\midrule
+\texttt{full} & 1.09e-14 & 1.0453 & 0.0137 & 0.0331 & 3.50 & 0.825 & 3/221 & 2.00 & 0.00132 & 0.7632 & 0.5146 & 2.62 & 5/8 & 0.9287 \\
+\texttt{no\_lateral\_G} & 9.55e-15 & 1.0000 & 0.0050 & 0.0382 & 3.00 & 0.844 & 0/0 & 1.00 & 0.00276 & 0.7534 & 0.5327 & 3.62 & 6/8 & 0.9355 \\
+\texttt{unregulated\_sync} & 1.44e-14 & 0.4139 & 0.0151 & 0.5599 & 5.62 & 0.846 & 0/266 & 1.75 & 0.00159 & 0.8232 & 0.5391 & 3.62 & 5/8 & 0.9414 \\
+\texttt{fixed\_hierarchy} & 8.88e-15 & 0.9466 & 0.0149 & 0.0000 & 4.12 & 0.101 & 0/100 & 1.88 & 0.00103 & 0.7773 & 0.5327 & 4.00 & 8/8 & 0.9268 \\
+\texttt{top\_down\_only} & 1.09e-14 & 1.0467 & 0.0136 & 0.0331 & 3.50 & 0.826 & 0/222 & 2.00 & 0.00132 & 0.7534 & 0.5132 & 2.62 & 5/8 & 0.9287 \\
+\texttt{corr\_only\_fusion} & 1.09e-14 & 0.9862 & 0.0167 & 0.0420 & 2.00 & 0.837 & 40/197 & 2.38 & 0.00095 & 0.7388 & 0.5137 & 3.38 & 3/8 & 0.9229 \\
+\texttt{no\_upward\_macro} & 1.18e-14 & 1.0497 & 0.0135 & 0.0357 & 3.75 & 0.830 & 2/222 & 2.00 & 0.00167 & 0.7651 & 0.5254 & 2.62 & 6/8 & 0.9287 \\
+\texttt{random\_macro} & 1.15e-14 & 1.0682 & 0.0135 & 0.0413 & 3.88 & 0.830 & 0/214 & 1.88 & 0.00169 & 0.8003 & 0.5479 & 3.62 & 3/8 & 0.8350 \\
+\texttt{fixed\_U} & 9.99e-15 & 1.0448 & 0.0145 & 0.0304 & 3.62 & 0.840 & 3/231 & 1.00 & 0.00276 & 0.7041 & 0.5020 & 3.12 & 5/8 & 0.9375 \\
+\texttt{cov\_only\_U} & 1.04e-14 & 1.0706 & 0.0130 & 0.0419 & 4.12 & 0.826 & 2/226 & 4.00 & 0.00083 & 0.8247 & 0.5649 & 3.25 & 6/8 & 0.9355 \\
+\texttt{random\_axis\_U} & 1.11e-14 & 1.0886 & 0.0151 & 0.0122 & 4.12 & 0.827 & 3/234 & 4.00 & 0.00083 & 0.7842 & 0.5308 & 3.00 & 5/8 & 0.9326 \\
+\texttt{no\_repair\_primitives} & 1.07e-14 & 1.0410 & 0.0137 & 0.0376 & 3.25 & 0.834 & 3/215 & 1.75 & 0.00136 & 0.7041 & 0.5020 & 2.12 & 8/8 & 0.9062 \\
+\texttt{noise\_free\_training} & 1.04e-14 & 1.0409 & 0.0150 & 0.0217 & 4.12 & 0.813 & 9/245 & 2.25 & 0.00132 & 0.7041 & 0.5020 & 2.25 & 6/8 & 0.9062 \\
+\texttt{flat\_primitives\_only} & 9.99e-15 & 1.0560 & 0.0144 & 0.0271 & 3.88 & 0.837 & 2/219 & 2.12 & 0.00131 & 0.7622 & 0.5347 & 2.12 & 8/8 & 0.9062 \\
+\texttt{fixed\_meta\_E} & 1.07e-14 & 1.0624 & 0.0137 & 0.0288 & 3.88 & 0.827 & 2/216 & 1.88 & 0.00154 & 0.7798 & 0.5420 & 2.88 & 5/8 & 0.9395 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\paragraph{Confirmed mechanics and isolated failure modes.}
+\texttt{HRV v1} confirms repulsive lateral diversification (\texttt{HRV-E1}: $2.74\times$ environmental SD vs.\ $55.99\%$ collapse in \texttt{unregulated\_sync} and $0/0$ coalitions in \texttt{no\_lateral\_G}), metabolic turnover (\texttt{HRV-E2}: $53$ nucleations, $47$ fissions, $3$ integrations, $64$ dissolutions yielding $82.5\%$ vs.\ $10.1\%$ survival), causal ETI (\texttt{HRV-E3}: $3/221$ passing all $4$ checks with $d_{\mathrm{eff}} = 1.344$, $+58.03$ bits, $\Delta Q_{\mathrm{causal}} = +0.0477$, $+0.7003$ repair vs.\ \texttt{corr\_only\_fusion} $40/197$ at $-156.38$ bits and $101$ dissolutions), and noisy majority-vote router choice (\texttt{HRV-E6}: $3/7$ explicit \texttt{vote} routers vs.\ $0/8$ and $0/7$, decaying to $0.5146$ at depth $32$). Simultaneously, four diagnostic limits emerge: (1) founding root dissolution ($8/8$ seeds) discards macros, trapping \texttt{full} at $2.62/6$ ($0/8$ cross-lineage despite $41/116$ upward decodes and $28$ parent edits) behind immortal \texttt{fixed\_hierarchy} ($4.00/6$, $8/8$ ZR); (2) $7$-op width-$3$ beam crowding yields $3.62/6$ for \texttt{random\_macro} despite degraded $0.8350$ newborn quality; (3) $\mathbb{R}^4$ lets \texttt{cov\_only\_U} and \texttt{random\_axis\_U} fill all $4/4$ dims despite negative per-proposal MDL ($-10.16$ and $-1.12$ vs.\ $+24.10$ bits in \texttt{full}, $2.58\times$ per-dim efficiency); and (4) 3-scalar $\theta \in \mathbb{R}^3$ ($[+0.116, +0.308, -0.119]$) lifts early promotions ($0.920$ vs.\ $0.742$ per $1{,}000$ primitive steps) yet ends below \texttt{fixed\_meta\_E} ($2.62$ vs.\ $2.88$).
+
+\section{Cross-Lineage Cumulative Evolution in \texttt{HRV v2} ($136$ Runs)}
+\label{sec:v2}
+
+Across $8 \text{ seeds} \times 17 \text{ arms} = 136$ runs ($t = 0..224$, $148{,}896$ frozen searches, $4{,}824$ ETI clamps, $14{,}995$ 16D receptor audits, $1{,}114$ bequests/merges, $3{,}523$ compound knockouts, $544$ transitions, $26$ snapshots), pre-run mid-trajectory \texttt{--resume} ($t = 95 \to 140$) yields bit-exact agreement (\texttt{state\_equal} $=$ \texttt{true}, \texttt{byte\_equal} $=$ \texttt{true}, state digest \texttt{22459087...}), and worst invariant drift across all $136$ runs is $1.95 \times 10^{-14}$ ($1.51 \times 10^{-14}$ in \texttt{full\_v2}). All $136/136$ full-state trajectory replays pass on \texttt{mini} (Python $3.14.4$ / NumPy $2.5.2$), while $136/136$ \texttt{verify\_run} conservation, search, ETI, receptor, knockout, and channel checks pass on \texttt{Main} (Python $3.12.13$ / NumPy $2.4.6$, where raw float64 SHA-256 differs by 1-ULP BLAS/QR rounding). Table~\ref{tab:v2_matrix} presents the full $17$-arm matrix.
+
+\begin{table}[htbp]
+\centering
+\caption{Complete $17$-arm \texttt{HRV v2} ablation matrix ($8$ seeds per arm, $t = 0..224$).}
+\label{tab:v2_matrix}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrrrrrrrrrrrrrrrrrrr@{}}
+\toprule
+Arm & Max Drift & Div & Env SD & Sync & Nov & Surv & ETI & $U$ Dim & Pred MSE & MDL (b) & Eff/Dim & Child Acc & D-4 & D-32 & Caps (/8) & Cross & ZR & Offsp.\ $Q$ & Late Sol & $n_M$ \\
+\midrule
+\texttt{full\_v2} & 1.51e-14 & 1.0061 & 0.0157 & 0.0169 & 2.50 & 0.843 & 7/322 & 2.25 & 0.001870 & +1046.5 & +0.020799 & 0.9191 & 0.7769 & 0.5151 & \textbf{5.62} & 1.00 & 4/8 & 0.8148 & 91.0 & 9.6 \\
+\texttt{no\_bequest} & 1.38e-14 & 1.0385 & 0.0162 & 0.0156 & 2.75 & 0.843 & 3/312 & 2.75 & 0.001578 & +977.7 & +0.015166 & 0.9345 & 0.7754 & 0.5479 & 4.38 & 0.00 & 0/8 & 0.7316 & 85.6 & 7.2 \\
+\texttt{no\_lateral\_G} & 1.42e-14 & 1.0275 & 0.0055 & 0.0547 & 2.75 & 0.858 & 0/0 & 1.88 & 0.003835 & +266.0 & +0.021333 & 0.8715 & 0.7788 & 0.5215 & 4.75 & 0.00 & 3/8 & 0.7568 & 71.2 & 8.9 \\
+\texttt{unregulated\_sync} & 1.95e-14 & 0.3882 & 0.0105 & 0.5462 & 4.75 & 0.856 & 0/361 & 3.38 & 0.001932 & +1003.3 & +0.009612 & 0.9382 & 0.7998 & 0.5293 & 4.75 & 0.12 & 1/8 & 0.6529 & 99.4 & 11.0 \\
+\texttt{fixed\_hierarchy} & 9.99e-15 & 0.9270 & 0.0154 & 0.0052 & 2.62 & 0.072 & 0/107 & 2.25 & 0.002326 & +748.1 & +0.021033 & 0.9049 & 0.8477 & 0.5576 & 4.50 & 0.00 & 3/8 & 0.7025 & 120.1 & 8.9 \\
+\texttt{top\_down\_only} & 1.51e-14 & 1.0133 & 0.0157 & 0.0150 & 2.50 & 0.845 & 0/332 & 2.38 & 0.001764 & +1012.9 & +0.019411 & 0.9266 & 0.7271 & 0.5049 & 5.50 & 0.38 & 3/8 & 0.8557 & 87.4 & 9.9 \\
+\texttt{corr\_only\_fusion} & 1.20e-14 & 1.0023 & 0.0169 & 0.0156 & 2.75 & 0.843 & 40/244 & 2.75 & 0.004100 & +1071.8 & +0.012496 & 0.9060 & 0.7651 & 0.5132 & 5.62 & 1.25 & 3/8 & 0.8625 & 99.2 & 11.0 \\
+\texttt{no\_upward\_macro} & 1.42e-14 & 1.0171 & 0.0146 & 0.0247 & 2.62 & 0.835 & 3/305 & 2.50 & 0.004884 & +974.7 & +0.012179 & 0.9136 & 0.7783 & 0.5269 & 4.62 & 0.00 & 2/8 & 0.7461 & 78.5 & 9.1 \\
+\texttt{random\_macro} & 1.58e-14 & 0.9896 & 0.0161 & 0.0215 & 2.38 & 0.836 & 7/313 & 2.25 & 0.004303 & +1033.8 & +0.016369 & 0.8696 & 0.7290 & 0.5073 & \textbf{2.00} & 1.75 & 0/8 & 0.5000 & 38.5 & 11.0 \\
+\texttt{fixed\_U} & 1.47e-14 & 0.9938 & 0.0140 & 0.0098 & 2.75 & 0.850 & 1/340 & 1.00 & 0.025168 & 0.0 & 0.000000 & 0.6052 & 0.7271 & 0.5171 & 5.62 & 0.62 & 5/8 & 0.8074 & 86.6 & 9.8 \\
+\texttt{cov\_only\_U} & 1.47e-14 & 0.9996 & 0.0151 & 0.0222 & 2.62 & 0.833 & 3/310 & 4.62 & 0.025608 & \textbf{-689.0} & \textbf{-0.000243} & 0.6115 & 0.7769 & 0.5317 & 5.38 & 0.38 & 5/8 & 0.8650 & 93.2 & 10.4 \\
+\texttt{random\_axis\_U} & 1.44e-14 & 1.0046 & 0.0150 & 0.0346 & 3.25 & 0.829 & 2/334 & 5.00 & 0.023924 & \textbf{-637.9} & +0.000311 & 0.6334 & 0.7305 & 0.5103 & 5.12 & 0.62 & 5/8 & 0.7580 & 79.0 & 10.0 \\
+\texttt{no\_repair\_primitives} & 1.51e-14 & 1.0040 & 0.0159 & 0.0189 & 3.62 & 0.845 & 5/306 & 2.50 & 0.001849 & +982.1 & +0.017990 & 0.9225 & 0.7041 & 0.5020 & 5.00 & 0.12 & 4/8 & 0.8965 & 79.1 & 9.9 \\
+\texttt{noise\_free\_training} & 1.51e-14 & 0.9942 & 0.0152 & 0.0221 & 2.38 & 0.836 & 2/315 & 2.38 & 0.003821 & +983.2 & +0.014955 & 0.8915 & 0.7041 & 0.5020 & 4.88 & 0.12 & 6/8 & 0.8484 & 120.4 & 10.5 \\
+\texttt{flat\_primitives\_only} & 1.44e-14 & 1.0076 & 0.0146 & 0.0208 & 2.50 & 0.850 & 4/323 & 2.62 & 0.001413 & +1015.9 & +0.014938 & 0.9405 & 0.7041 & 0.5020 & \textbf{2.25} & 0.00 & 8/8 & 0.5000 & 50.9 & 0.0 \\
+\texttt{fixed\_meta\_E} & 1.44e-14 & 1.0012 & 0.0166 & 0.0137 & 3.25 & 0.844 & 6/293 & 2.50 & 0.003778 & +970.4 & +0.013976 & 0.8895 & 0.7778 & 0.5303 & 4.88 & 0.38 & 3/8 & 0.5496 & 77.1 & 17.6 \\
+\texttt{scalar\_meta\_E} & 1.51e-14 & 1.0010 & 0.0151 & 0.0143 & 2.75 & 0.849 & 6/307 & 2.50 & 0.001494 & +1036.7 & +0.018698 & 0.9323 & 0.7769 & 0.5122 & 4.88 & 0.62 & 1/8 & 0.7066 & 90.0 & 12.8 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\paragraph{Causal inheritance and knockout witnesses.}
+With dissolution bequest and ETI merge ($84$ bequests/merges, $138/479$ decoded upward transmissions), \texttt{full\_v2} attains $5.62/8$ capabilities ($[4,4,8,5,5,8,6,5]$), $1.00/8$ cross-lineage skills, $4$ \texttt{exclusive\_cross} additions, $3$ \texttt{qualified} transitions, $0.8148$ offspring quality, and $84.3\%$ survival, beating \texttt{no\_bequest} ($4.38/8$, $0.00$ cross, $0/8$ ZR), \texttt{no\_upward\_macro} ($4.62/8$, $0.00$ cross), and \texttt{fixed\_hierarchy} ($4.50/8$, $0.00$ cross, $7.2\%$ survival). In seed $2$ (\texttt{owner} $= 13$, $8/8$ caps), lineage $[0,4]$ flows $4 \to 0 \to 6 \to 7 \to 13$, combining with $[13]$ in an $18$-op \texttt{full\_life\_cycle} AST across all $4$ held-out offspring ($q \in [0.96250, 0.97500]$) where knocking out either $[0:3]$ ($[0,4]$) or $[11:15]$ ($[13]$) collapses quality to $0.5000$. In seed $5$ (\texttt{owner} $= 7$, $8/8$ caps, $5/8$ cross), lineages $[0,4]$, $[1]$, $[3,7]$, and $[3]$ compose a $22$-op AST ($q = 0.98750$ on $3/4$ children, $0.95625$ on child $2$); knocking out $[0:4]$ drops quality to $0.5000$ while knocking out $[4:9]$ ($[1]$) drops quality to $0.9125$ ($0.9000$ / $0.9250$; child $1$ drops to $0.5000$ under $[9:13]$ knockout). Reaching $8/8$ occurs in $2/8$ seeds and strict ZR in $4/8$ seeds: in seeds $0, 1$ root turnover moves \texttt{subtree\_min\_id} to an uninherited surviving tree (losing \texttt{repair} / \texttt{cooperation}), while seeds $3, 4$ incur $1$ and $3$ single-probe \texttt{instance\_losses}.
+
+\paragraph{18-op DSL, 16D decoy trapping, and structural $\mathcal{E}_v$.}
+Under uniform budgets, \texttt{flat\_primitives\_only} stalls at $2.25/8$ and arity-matched \texttt{random\_macro} collapses to $2.00/8$ ($0/8$ deep goals, $0.5000$ offspring quality, with its $1.75$ \texttt{cross} confined exclusively to shallow \texttt{homeostasis}/\texttt{relay}). In $\mathbb{R}^{16}$, \texttt{full\_v2} expands selectively to $2.25/5$ dims ($0.001870$ pred MSE, $+1{,}046.5$ online MDL bits, $91.91\%$ child accuracy), whereas raw covariance \texttt{cov\_only\_U} chases $12$ higher-variance nuisances ($4.62/5$ dims, lowering 16D reconstruction error to $0.08666$ vs.\ $0.14061$ while worsening prediction MSE to $0.025608$ behind \texttt{fixed\_U}'s $0.025168$, $-689.0$ online MDL bits, $61.15\%$ child accuracy). The adaptive 5-operator meta-policy $\mathcal{E}_v$ surpasses both \texttt{fixed\_meta\_E} and \texttt{scalar\_meta\_E} across capabilities ($5.62$ vs.\ $4.88$ / $4.88$), cross-lineage ($1.00$ vs.\ $0.38$ / $0.62$), ZR ($4/8$ vs.\ $3/8$ / $1/8$), offspring quality ($0.8148$ vs.\ $0.5496$ / $0.7066$), late solved trials ($91.0$ vs.\ $77.1$ / $90.0$), and library compactness ($9.6$ vs.\ $17.6$ / $12.8$ macros via $95$ terminal root prunes), while conditional mean \texttt{first\_proposals} on solved late trials reads slightly higher ($67.4$ vs.\ $61.6$ / $61.5$) because \texttt{full\_v2} solves deeper multi-subsystem tasks (dropping internally from $145.9$ in $I_1$ to $47.7$ in $I_4$). Ecological mechanics remain intact in \texttt{v2} ($2.85\times$ env SD; $7/322$ all-4 ETI at $d_{\mathrm{eff}} = 1.282, +96.32$ bits, $\Delta Q_{\mathrm{causal}} = +0.28588, +1.1790$ repair vs.\ \texttt{corr\_only\_fusion} $40/244$ at $-183.06$ bits and $-0.0989$ repair; $4/4$ \texttt{vote} routers vs.\ $0/6$ in both channel ablations, decaying to $0.5151$ at depth $32$). Table~\ref{tab:v1_v2} summarizes this progression.
+
+\begin{table}[htbp]
+\centering
+\caption{Resolution of the four \texttt{HRV v1} bottlenecks in \texttt{HRV v2}.}
+\label{tab:v1_v2}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}p{0.22\textwidth}p{0.25\textwidth}p{0.27\textwidth}p{0.26\textwidth}@{}}
+\toprule
+Bottleneck & \texttt{HRV v1} ($120$ runs) & \texttt{HRV v2} ($136$ runs) & Resolution \\
+\midrule
+Mortality vs.\ inheritance & \texttt{full} $2.62/6$, $0/8$ cross vs.\ \texttt{fixed\_hierarchy} $4.00/6$ ($10.1\%$) & \texttt{full\_v2} $5.62/8$, $1.00/8$ cross ($84.3\%$) vs.\ \texttt{no\_bequest} $4.38/8$, \texttt{fixed} $4.50/8$ & Bequest + ETI merge unite inheritance with metabolic turnover \\
+Beam/alphabet crowding & \texttt{random\_macro} $3.62/6$ vs.\ \texttt{full} $2.62/6$ & \texttt{random\_macro} $2.00/8$ ($0/8$ deep) vs.\ \texttt{full\_v2} $5.62/8$ & 18-op DSL + \emph{Stitch} MDL eliminate random prefix crowding \\
+Receptor saturation & $\mathbb{R}^4$: \texttt{cov\_only\_U} fills $4/4$ ($0.00083$ MSE) & $\mathbb{R}^{16}$: \texttt{cov\_only\_U} trapped ($4.62$d, $0.025608$, $-689$b) vs.\ \texttt{full\_v2} ($2.25$d, $0.001870$, $+1046.5$b) & High-variance nuisances separate 5-criteria PLS predictive gate from raw SVD \\
+Adaptive meta-policy $\mathcal{E}_v$ & 3-scalar $\theta$ ($2.62/6$) trails \texttt{fixed\_meta\_E} ($2.88/6$) & \texttt{full\_v2} ($5.62/8$, $9.6$ mac) beats \texttt{fixed\_meta\_E} ($4.88/8$, $17.6$) \& \texttt{scalar\_meta\_E} ($4.88/8$, $1/8$ ZR) & Fixed 5-op abstraction policy + delayed utilization/budget credit + \texttt{utility\_prune} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\subsection{Oracle-Free \texttt{HRV v2.1} Major Revision, \texttt{fixed\_18\_ops} Baseline, and Exact Paired Sign Tests}
+\label{sec:v2_1}
+
+To remove the upward-transfer oracle (\texttt{CRITICAL-02}), benchmark the zero-search fixed 18-op baseline (\texttt{MAJOR-01}), and quantify per-seed significance, we execute a clean non-destructive \texttt{HRV v2.1} $136$-run matrix (\texttt{results/v2\_1/hrv\_v2\_1\_ablations.json}, \texttt{hrv\_v2\_1\_stats.json}, \texttt{hrv\_v2\_1\_verification.json}), gated by mid-run \texttt{--resume} equivalence ($t=95 \to 140$, digest \texttt{4fe0a804...}). The independent verifier (\texttt{src/hrv\_v2\_1/verify.py}) confirms $136/136$ full-state SHA-256 replays, $7{,}714/7{,}714$ zero-oracle CRC-16-CCITT packet replays ($630$ CRC-valid, $630$ exact matches, \textbf{$0$ CRC false accepts}), $32/32$ \texttt{fixed\_18\_ops} replays, $70{,}752$ frozen searches, $4{,}692$ ETI clamps, $14{,}807$ 16D receptor decisions, $1{,}088$ bequests, and $2{,}257$ compound knockouts.
+
+\paragraph{Zero-search \texttt{fixed\_18\_ops} baseline (\texttt{MAJOR-01}) and exhaustive $68{,}570$-state BFS ceiling proof.}
+Executing \texttt{list(dsl.OPS)} ($18$ primitives, energy $23$, $0$ search proposals) on all $32$ held-out probes ($256$ probe-goal cells) yields $241/256$ ($94.14\%$) pass rate: $32/32$ ($100\%$) on \texttt{homeostasis}, \texttt{relay}, \texttt{framing}, \texttt{cooperation}, and \texttt{morphogenesis}, and $27/32$ ($84.38\%$, mean quality $0.9684$) on \texttt{repair}, \texttt{fault\_tolerant\_coop}, and \texttt{full\_life\_cycle}. On all $5$ failed probes (\texttt{S1\#1, S1\#3, S3\#1, S4\#0, S7\#0}), unrestricted BFS over all $18$ operators projected onto the $7$ communication-relevant registers ($0..6$; \texttt{results/v2\_1/hrv\_v2\_1\_ceiling\_bfs.json}) exhaustively visits $13{,}714$ reachable states per probe ($68{,}570$ total) and caps every single state at $94.375\%$ ($302/320 < 95\%$), proving $[8,5,8,5,5,8,8,5]$ (mean $6.50/8$) is the true reachable ceiling within the DSL. Thus \texttt{full\_v2\_1} recovers $5.38/8$ ($82.7\%$ of ceiling) from a shuffled unlabelled alphabet under $300$ proposals (and $10$-token depth cap), vs.\ \texttt{flat\_primitives\_only} ($2.25/8 = 34.6\%$) and \texttt{random\_macro} ($1.88/8 = 28.8\%$).
+
+\paragraph{Honest CRC-16 upward transmission telemetry (\texttt{CRITICAL-02}).}
+Serializing full ASTs, lineage tags, and 16-bit CRC-16 yields $46\text{--}206$ bit packets in \texttt{full\_v2\_1} (median $62$ bits; max $273$ bits across all $136$ runs), where residual 3-majority bit error $q = 3p^2(1-p)+p^3 = 0.028$ gives $(1-q)^n \approx 24.2\%$ at $50$ bits and $5.8\%$ at $100$ bits. In \texttt{full\_v2\_1}, $521$ attempts split into $32$ CRC-valid deliveries ($6.1\%$ per-attempt rate, distinct from eventual per-packet delivery), $98$ drops after $4$ retries, and $391$ intermediate failed attempts (down from $28.8\% = 138/479$ under the leaf-only oracle in \texttt{full\_v2}; across all $136$ runs: $630/7{,}714 = 8.2\%$, $0$ false accepts, $491$ changed). While $32/32$ decoded ASTs are exact and mutate $26$ parent libraries, \textbf{standalone upward transfer produced $0$ qualified non-regressing cross-lineage expansions}. Crucially, \texttt{no\_repair\_primitives} drops to $0/634$ ($0.0\%$, $142$ dropped) while \texttt{noise\_free\_training} achieves $233/233$ ($100.0\%$, $0$ dropped). In \texttt{v2.1}, zero-regression holds in $5/8$ seeds (\texttt{v2}: $4/8$, \texttt{random\_macro}: $0/8$), and per-seed \texttt{cross\_lineage} is $[0,0,5,2,0,0,0,0]$ (mean $0.88$, vs.\ \texttt{random\_macro} $1.38$ on shallow 2--4 op goals). Table~\ref{tab:v2_1_matrix} reports the full per-seed capability and CRC telemetry matrix, and Table~\ref{tab:v2_1_sign} reports exact paired two-sided binomial sign tests (excluding ties, unadjusted exploratory $p$-values across $n=8$ seeds).
+
+\begin{table}[htbp]
+\centering
+\caption{\texttt{HRV v2.1} per-seed capability matrix (\texttt{S0..S7}) and honest CRC-16 upward transmission telemetry across all $17$ arms.}
+\label{tab:v2_1_matrix}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llrrrrrrrrr@{}}
+\toprule
+Arm (\texttt{HRV v2.1}) & Caps (\texttt{S0..S7}) & Caps Mean & Cross Mean & Offsp.\ FLC & Rec.\ MSE & Msg & CRC Valid & Changed & Dropped & Qual.\ Tr. \\
+\midrule
+\texttt{full\_v2\_1} & 5 5 8 5 4 6 5 5 & \textbf{5.38} & 0.88 & 0.8068 & 0.0052 & 521 & 32 & 26 & 98 & 0 \\
+\texttt{corr\_only\_fusion} & 6 5 8 5 4 4 6 5 & 5.38 & 0.88 & 0.8201 & 0.0051 & 713 & 61 & 42 & 125 & 2 \\
+\texttt{cov\_only\_U} & 5 5 8 5 5 4 5 5 & 5.25 & 0.62 & 0.8037 & 0.0254 & 582 & 35 & 22 & 111 & 2 \\
+\texttt{top\_down\_only} & 5 5 8 5 4 5 5 4 & 5.12 & 0.88 & 0.7586 & 0.0015 & 424 & 23 & 19 & 81 & 0 \\
+\texttt{fixed\_U} & 4 5 7 5 5 6 5 4 & 5.12 & 0.62 & 0.8123 & 0.0252 & 505 & 27 & 17 & 94 & 0 \\
+\texttt{no\_repair\_primitives} & 5 5 5 5 5 5 5 5 & 5.00 & 0.00 & 0.8965 & 0.0042 & 634 & 0 & 0 & 142 & 0 \\
+\texttt{fixed\_meta\_E} & 5 4 5 5 4 6 6 5 & 5.00 & 0.75 & 0.5971 & 0.0038 & 461 & 32 & 27 & 85 & 0 \\
+\texttt{scalar\_meta\_E} & 5 5 5 5 4 6 6 4 & 5.00 & 0.25 & 0.5986 & 0.0019 & 528 & 30 & 26 & 99 & 0 \\
+\texttt{random\_axis\_U} & 4 5 7 5 4 4 5 5 & 4.88 & 0.12 & 0.8310 & 0.0239 & 428 & 24 & 16 & 83 & 0 \\
+\texttt{noise\_free\_training} & 4 5 5 5 5 5 5 5 & 4.88 & 0.12 & 0.8484 & 0.0038 & 233 & 233 & 178 & 0 & 0 \\
+\texttt{unregulated\_sync} & 5 4 6 4 4 5 6 4 & 4.75 & 0.12 & 0.6529 & 0.0019 & 360 & 26 & 24 & 68 & 0 \\
+\texttt{fixed\_hierarchy} & 4 5 5 4 4 5 5 5 & 4.62 & 0.00 & 0.6498 & 0.0023 & 750 & 55 & 49 & 153 & 0 \\
+\texttt{no\_upward\_macro} & 4 5 5 5 4 4 5 5 & 4.62 & 0.00 & 0.7461 & 0.0049 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{no\_bequest} & 5 5 4 5 4 4 5 4 & 4.50 & 0.00 & 0.8117 & 0.0016 & 459 & 26 & 25 & 88 & 0 \\
+\texttt{no\_lateral\_G} & 4 5 5 4 4 5 5 4 & 4.50 & 0.00 & 0.7401 & 0.0020 & 526 & 23 & 17 & 109 & 0 \\
+\texttt{flat\_primitives\_only} & 2 2 2 3 2 2 3 2 & 2.25 & 0.00 & 0.5000 & 0.0014 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{random\_macro} & 2 2 2 2 1 2 2 2 & 1.88 & 1.38 & 0.5000 & 0.0043 & 590 & 3 & 3 & 130 & 0 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Paired two-sided exact binomial sign tests (\texttt{full\_v2\_1} vs.\ each arm across $n=8$ seeds; format \texttt{wins-losses-ties (p)}, bold $p<0.05$ unadjusted; lower MSE is better).}
+\label{tab:v2_1_sign}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Comparison Arm & Terminal Caps & Cross-Lineage & Offspring FLC Quality & 16D Receptor MSE \\
+\midrule
+\texttt{flat\_primitives\_only} & \textbf{8-0-0 (p=0.0078)} & 2-0-6 (p=0.5000) & \textbf{6-0-2 (p=0.0312)} & 2-5-1 (p=0.4531) \\
+\texttt{random\_macro} & \textbf{8-0-0 (p=0.0078)} & 1-5-2 (p=0.2188) & \textbf{6-0-2 (p=0.0312)} & 5-3-0 (p=0.7266) \\
+\texttt{cov\_only\_U} & 1-1-6 (p=1.0000) & 2-1-5 (p=1.0000) & 1-1-6 (p=1.0000) & \textbf{8-0-0 (p=0.0078)} \\
+\texttt{random\_axis\_U} & 3-0-5 (p=0.2500) & 2-0-6 (p=0.5000) & 2-2-4 (p=1.0000) & \textbf{8-0-0 (p=0.0078)} \\
+\texttt{fixed\_U} & 3-1-4 (p=0.6250) & 2-2-4 (p=1.0000) & 2-2-4 (p=1.0000) & \textbf{7-0-1 (p=0.0156)} \\
+\texttt{no\_lateral\_G} & 5-0-3 (p=0.0625) & 2-0-6 (p=0.5000) & 3-1-4 (p=0.6250) & 3-5-0 (p=0.7266) \\
+\texttt{fixed\_hierarchy} & 4-0-4 (p=0.1250) & 2-0-6 (p=0.5000) & 3-0-5 (p=0.2500) & 4-4-0 (p=1.0000) \\
+\texttt{unregulated\_sync} & 5-1-2 (p=0.2188) & 2-1-5 (p=1.0000) & 4-0-4 (p=0.1250) & 4-4-0 (p=1.0000) \\
+\texttt{no\_bequest} & 3-0-5 (p=0.2500) & 2-0-6 (p=0.5000) & 4-1-3 (p=0.3750) & 2-4-2 (p=0.6875) \\
+\texttt{no\_upward\_macro} & 3-0-5 (p=0.2500) & 2-0-6 (p=0.5000) & 2-0-6 (p=0.5000) & 2-3-3 (p=1.0000) \\
+\texttt{fixed\_meta\_E} & 2-1-5 (p=1.0000) & 2-4-2 (p=0.6875) & 4-0-4 (p=0.1250) & 4-4-0 (p=1.0000) \\
+\texttt{scalar\_meta\_E} & 2-1-5 (p=1.0000) & 2-2-4 (p=1.0000) & 4-0-4 (p=0.1250) & 4-4-0 (p=1.0000) \\
+\texttt{top\_down\_only} & 2-0-6 (p=0.5000) & 0-0-8 (p=1.0000) & 1-0-7 (p=1.0000) & 1-3-4 (p=0.6250) \\
+\texttt{corr\_only\_fusion} & 1-2-5 (p=1.0000) & 1-3-4 (p=0.6250) & 1-3-4 (p=0.6250) & 3-4-1 (p=1.0000) \\
+\texttt{no\_repair\_primitives} & 2-1-5 (p=1.0000) & 2-0-6 (p=0.5000) & 1-2-5 (p=1.0000) & 5-3-0 (p=0.7266) \\
+\texttt{noise\_free\_training} & 3-1-4 (p=0.6250) & 2-1-5 (p=1.0000) & 1-1-6 (p=1.0000) & 4-4-0 (p=1.0000) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\paragraph{Component-level attribution and multiple-comparison note.}
+Table~\ref{tab:v2_1_sign} isolates distinct roles: macro abstraction shows consistent $8/8$-seed dominance for budgeted search mastery (unadjusted exploratory $p=0.0078125$ vs.\ \texttt{flat\_primitives\_only} and \texttt{random\_macro}, combining sub-solution reuse, search-space abstraction, extended primitive horizon per $10$-token depth, and cultural inheritance); the 5-criteria endogenous predictive receptor $U_v$ shows consistent dominance for 16D prediction MSE ($\sim 78\text{--}79\%$ MSE reduction: $0.005245$ vs.\ $0.023924\text{--}0.025380$, $8\text{--}0\text{--}0, p=0.0078125$ vs.\ \texttt{cov\_only\_U} and \texttt{random\_axis\_U}; $7\text{--}0\text{--}1, p=0.015625$ vs.\ \texttt{fixed\_U}, reflecting predictive feature validity rather than physical sender intervention); ETI drives post-integration physical repair; bequest drives turnover retention; and adaptive $\mathcal{E}_v$ drives dictionary compactness. Because $2^{-7}=0.0078125$ is the minimum possible two-sided sign-test $p$-value at $n=8$ seeds, Bonferroni adjustment across $16$ arm comparisons ($16 \times 4 = 64$ tests) yields $p_{\mathrm{adj}} = 0.0078125 \times 16 = 0.125$; individual structural ablations (\texttt{no\_lateral\_G}, \texttt{fixed\_hierarchy}, \texttt{no\_bequest}, \texttt{no\_upward\_macro}, \texttt{fixed\_meta\_E}, \texttt{scalar\_meta\_E}) are directional but non-significant at $n=8$ seeds because four seeds saturate the proved $5/8$ reachable ceiling.
+
+\section{Discussion, Limitations, and Conclusion}
+\label{sec:discussion}
+
+By unifying five exact theorems and $392$ counterfactual runs ($120$ in \texttt{v1}, $136$ in \texttt{v2}, $136$ in oracle-free \texttt{v2.1}), \texttt{HRV} closes the open link left by \emph{Inductive Closed Vortex}~\cite{maeda2026}: a strictly closed system can spontaneously nucleate vortices from a vortex-free initialized fluid state, balance top-down splitting and bottom-up causal coordinator-selection integration without norm double-counting, perform oracle-free CRC-16 upward reception ($32/521$ exact deliveries with $0$ false accepts in \texttt{full\_v2\_1}, though $0$ standalone qualified upward capability expansions), and evolve cumulative cross-lineage abstractions on a synthetic bit-register skill benchmark across ancestral turnover.
+
+Five concrete boundaries govern these findings and define \textbf{\texttt{HRV v3}}: (1) in \texttt{v1/v2/v2.1}, the 7-op (\texttt{v1}) and 18-op (\texttt{v2/v2.1}) \texttt{Cell -> Cell} DSLs are synthetic bit-register benchmarks coupled to $\Phi$ only via scalar \texttt{last\_quality}---compiling learned macros directly into physical skew-adjoint generators $J_v = A_v - A_v^\dagger$, typed hybrid structural operations, and open-ended meta-operator invention is the explicit target of \texttt{HRV v3}; (2) discrete macro tries, lineage arrays, histories, and rational registers sit outside $E_0$; (3) oracle-free CRC-16 packets of $46\text{--}206$ bits achieve $32/521$ ($6.1\%$ per-attempt; $98$ drops, $391$ intermediate failures; $0/634$ without repair primitives) exact deliveries and $0$ standalone qualified upward expansions while single-word $1 \to 3 \to 1$ return decays to $0.5146$/$0.5151$ at depth $32$, confirming Theorem~\ref{thm:noise}'s $w = \Omega(\log L)$ necessity, and non-upward pathways (fission inheritance, bequest merge, ETI merge, coordinator sharing, exact bit-width framing, noiseless ACK/retry) plus variable-length codecs remain idealized until \texttt{HRV v3}; (4) separate-tree turnover and the proved $5/8$ reachable ceiling on four seeds leave individual structural ablations non-significant at $n=8$ seeds (Bonferroni $p_{\mathrm{adj}} = 0.125$ across $16$ arms), while \texttt{compound\_intervention} audits the final program rather than mid-run bequest-blocked re-evolution; and (5) cross-platform execution across NumPy $2.4.6$ (\texttt{Main}) and NumPy $2.5.2$ (\texttt{mini}) agrees on all logical invariants while diverging at $1$-ULP BLAS/QR rounding in raw float64 trajectory hashes.
+
+\paragraph{Reproducibility and verified artifacts.}
+All code (\texttt{src/hrv\_theory/}, \texttt{src/hrv\_engine/}, \texttt{src/hrv\_v2/}, \texttt{src/hrv\_v2\_1/}), unit tests (\textbf{38/38 OK}: $16$ v1 + $10$ v2 + $12$ v2.1, \texttt{results/v2\_1/hrv\_v2\_1\_unit\_tests.txt}: \texttt{2fe43c1f...}), deterministic verifiers ($120/120$ \texttt{v1}, $136/136$ \texttt{v2}, and $136/136$ \texttt{v2.1} replays + $7{,}714/7{,}714$ zero-oracle CRC-16 decodes with $0$ false accepts), and SHA-256 verified primary JSONs are archived in the repository: \texttt{results/hrv\_part1\_theorems.json} (\texttt{22a2ec0d...}), \texttt{results/hrv\_part2\_ablations.json} (\texttt{9435ad84...}), \texttt{results/hrv\_resume\_gate.json} (\texttt{30a505fe...}), \texttt{results/hrv\_verification.json} (\texttt{8b0e2578...}), \texttt{results/v2/hrv\_v2\_ablations.json} (\texttt{a147a759...}), \texttt{results/v2/hrv\_v2\_resume\_gate.json} (\texttt{0d6d5d13...}), \texttt{results/v2/hrv\_v2\_verification.json} (\texttt{87bd93a0...}), \texttt{results/v2\_1/hrv\_v2\_1\_ablations.json} (\texttt{6797a826...}), \texttt{results/v2\_1/hrv\_v2\_1\_stats.json} (\texttt{1059a7c7...}), \texttt{results/v2\_1/hrv\_v2\_1\_ceiling\_bfs.json} (\texttt{e436b1bb...}, $68{,}570$-state BFS ceiling proof), \texttt{results/v2\_1/hrv\_v2\_1\_resume\_gate.json} (\texttt{3a5e2a65...}), and \texttt{results/v2\_1/hrv\_v2\_1\_verification.json} (\texttt{562b90a5...}), with all three manifests \texttt{results/SHA256SUMS} ($24/24$ OK), \texttt{results/v2/SHA256SUMS} ($15/15$ OK), and \texttt{results/v2\_1/SHA256SUMS} ($18/18$ OK) passing identically on both \texttt{Main} and \texttt{mini}.
+
+\begin{thebibliography}{99}
+\bibitem{adams2017a} A.~M. Adams, H.~Zenil, P.~C.~W. Davies, and S.~I. Walker, ``Formal definitions of unbounded evolution and innovation reveal universal mechanisms for open-ended evolution in dynamical systems,'' \emph{Scientific Reports}, vol.~7, p.~997, 2017.
+\bibitem{adams2017b} A.~M. Adams, A.~Berner, P.~C.~W. Davies, and S.~I. Walker, ``Physical universality, state-dependent dynamical laws and open-ended novelty,'' \emph{Entropy}, vol.~19, no.~9, p.~461, 2017.
+\bibitem{banzhaf2016} W.~Banzhaf, B.~Baumgaertner, G.~Beslon, R.~Doursat, J.~A. Foster, B.~McMullin, V.~V. de~Melo, T.~Miconi, L.~Spector, S.~Stepney, and R.~White, ``Defining and simulating open-ended novelty: requirements, guidelines, and challenges,'' \emph{Theory in Biosciences}, vol.~135, no.~3, pp.~131--161, 2016.
+\bibitem{berner2023} R.~Berner, T.~Gross, C.~Kuehn, J.~Kurths, and S.~Yanchuk, ``Adaptive dynamical networks,'' \emph{Physics Reports}, vol.~1031, pp.~1--59, 2023.
+\bibitem{biferale2003} L.~Biferale, ``Shell models of energy cascade in turbulence,'' \emph{Annual Review of Fluid Mechanics}, vol.~35, pp.~441--468, 2003.
+\bibitem{bowers2023} M.~Bowers, T.~X. Olausson, C.~Wong, G.~Grand, J.~B. Tenenbaum, K.~Ellis, and A.~Solar-Lezama, ``Top-down synthesis for library learning,'' \emph{Proc.\ ACM Program.\ Lang.}, vol.~7 (POPL), Article~41, pp.~1182--1213, 2023.
+\bibitem{ellis2021} K.~Ellis, C.~Wong, M.~Nye, M.~Sabl\'e-Meyer, L.~Morales, L.~Hewitt, L.~Cary, A.~Solar-Lezama, and J.~B. Tenenbaum, ``DreamCoder: bootstrapping inductive program synthesis with wake-sleep library learning,'' in \emph{Proc.\ PLDI}, pp.~835--850, 2021.
+\bibitem{ellis2023} K.~Ellis, L.~Wong, M.~Nye, M.~Sabl\'e-Meyer, L.~Cary, L.~Anaya~Pozo, L.~Hewitt, A.~Solar-Lezama, and J.~B. Tenenbaum, ``DreamCoder: growing generalizable, interpretable knowledge with wake--sleep Bayesian program learning,'' \emph{Philos.\ Trans.\ R.\ Soc.\ A}, vol.~381, no.~2251, 20220050, 2023.
+\bibitem{evans1999} W.~S. Evans and L.~J. Schulman, ``Signal propagation and noisy circuits,'' \emph{IEEE Trans.\ Inf.\ Theory}, vol.~45, no.~7, pp.~2367--2373, 1999.
+\bibitem{evans2000} W.~Evans, C.~Kenyon, Y.~Peres, and L.~J. Schulman, ``Broadcasting on trees and the Ising model,'' \emph{Ann.\ Appl.\ Probab.}, vol.~10, no.~2, pp.~410--433, 2000.
+\bibitem{hajek1991} B.~Hajek and T.~Weller, ``On the maximum tolerable noise for reliable computation by formulas,'' \emph{IEEE Trans.\ Inf.\ Theory}, vol.~37, no.~2, pp.~388--391, 1991.
+\bibitem{hoel2013} E.~P. Hoel, L.~Albantakis, and G.~Tononi, ``Quantifying causal emergence shows that macro can beat micro,'' \emph{Proc.\ Natl.\ Acad.\ Sci.\ USA}, vol.~110, no.~49, pp.~19790--19795, 2013.
+\bibitem{hoel2017} E.~P. Hoel, ``When the map is better than the territory,'' \emph{Entropy}, vol.~19, no.~5, p.~188, 2017.
+\bibitem{katz2005} N.~H. Katz and N.~Pavlovi\'c, ``Finite time blow-up for a dyadic model of the Euler equations,'' \emph{Trans.\ Amer.\ Math.\ Soc.}, vol.~357, no.~2, pp.~695--708, 2005.
+\bibitem{koza1994} J.~R. Koza, \emph{Genetic Programming II: Automatic Discovery of Reusable Programs}. MIT Press, 1994.
+\bibitem{koza1995} J.~R. Koza, ``Evolving the architecture of a multi-part program in genetic programming using architecture-altering operations,'' in \emph{Proc.\ IJCAI-95}, pp.~795--803, 1995.
+\bibitem{krakauer2020} D.~Krakauer, N.~Bertschinger, E.~Olbrich, J.~C. Flack, and N.~Ay, ``The information theory of individuality,'' \emph{Theory in Biosciences}, vol.~139, no.~2, pp.~209--223, 2020.
+\bibitem{langan2002} C.~M. Langan, ``The Cognitive-Theoretic Model of the Universe: A new kind of reality theory,'' \emph{Progress in Complexity, Information, and Design}, vol.~1, no.~2--3, pp.~1--55, 2002.
+\bibitem{maeda2026} Y.~Maeda, ``Inductive Closed Vortex: Impossibility Bounds and Constructive Models of Open-Ended Structural Growth in Closed Dynamical Systems,'' Zenodo \url{https://doi.org/10.5281/zenodo.24733257} and \url{https://github.com/AwakeningOS/inductive-closed-vortex}, 2026.
+\bibitem{makur2020} A.~Makur, E.~Mossel, and Y.~Polyanskiy, ``Broadcasting on random directed acyclic graphs,'' \emph{IEEE Trans.\ Inf.\ Theory}, vol.~66, no.~2, pp.~780--812, 2020.
+\bibitem{maynardsmith1995} J.~Maynard Smith and E.~Szathm\'ary, \emph{The Major Transitions in Evolution}. Oxford University Press, 1995.
+\bibitem{onsager1949} L.~Onsager, ``Statistical hydrodynamics,'' \emph{Il Nuovo Cimento}, vol.~6, no.~Suppl~2, pp.~279--287, 1949.
+\bibitem{stepney2012} S.~Stepney, ``Programming unconventional computers: Dynamics, development, self-reference,'' \emph{Entropy}, vol.~14, no.~10, pp.~1939--1952, 2012.
+\bibitem{tuteri2026} F.~Tuteri, S.~Chibbaro, and A.~Alexakis, ``Multi-branch shell models of two-dimensional turbulence exhibit dual energy-enstrophy cascades,'' \emph{arXiv:2603.11892}, 2026.
+\bibitem{vonneumann1956} J.~von~Neumann, ``Probabilistic logics and the synthesis of reliable organisms from unreliable components,'' in \emph{Automata Studies}, C.~E. Shannon and J.~McCarthy, Eds., Princeton University Press, pp.~43--98, 1956.
+\bibitem{west2015} S.~A. West, R.~M. Fisher, A.~Gardner, and E.~T. Kiers, ``Major evolutionary transitions in individuality,'' \emph{Proc.\ Natl.\ Acad.\ Sci.\ USA}, vol.~112, no.~33, pp.~10112--10119, 2015.
+\end{thebibliography}
+
+\end{document}

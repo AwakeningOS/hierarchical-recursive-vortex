@@ -1,0 +1,43 @@
+test_common_bootstrap_and_single_removal (test_hrv_ablations.Ablations.test_common_bootstrap_and_single_removal) ... ok
+test_counterfactual_birth_and_retention (test_hrv_ablations.Ablations.test_counterfactual_birth_and_retention) ... ok
+test_dsl_causal_source_and_noisy_vote (test_hrv_ablations.Ablations.test_dsl_causal_source_and_noisy_vote) ... ok
+test_frozen_program_charge_and_arity (test_hrv_ablations.Ablations.test_frozen_program_charge_and_arity) ... ok
+test_empty_then_genesis (test_hrv_engine.Engine.test_empty_then_genesis) ... ok
+test_intervention_and_extended_frame_drift (test_hrv_engine.Engine.test_intervention_and_extended_frame_drift) ... ok
+test_receptor_requires_two_sources (test_hrv_engine.Engine.test_receptor_requires_two_sources) ... ok
+test_repeated_fusion_split_has_versioned_lineage_and_orthogonal_supports (test_hrv_engine.Engine.test_repeated_fusion_split_has_versioned_lineage_and_orthogonal_supports) ... ok
+test_cli_equivalence (test_hrv_resume.Resume.test_cli_equivalence) ... ok
+test_failed_publication_preserves_prior_state_and_rejects_tamper (test_hrv_resume.Resume.test_failed_publication_preserves_prior_state_and_rejects_tamper) ... ok
+test_cantor (test_hrv_theorems.Theory.test_cantor) ... ok
+test_every_ledger (test_hrv_theorems.Theory.test_every_ledger) ... ok
+test_genesis (test_hrv_theorems.Theory.test_genesis) ... ok
+test_locality (test_hrv_theorems.Theory.test_locality) ... ok
+test_projectors_and_lineage (test_hrv_theorems.Theory.test_projectors_and_lineage) ... ok
+test_reconvergence_and_frontier (test_hrv_theorems.Theory.test_reconvergence_and_frontier) ... ok
+test_16d_receptor_decoy_resistance_and_cross_child_gate (test_hrv_v2.HRV2Tests.test_16d_receptor_decoy_resistance_and_cross_child_gate) ... ok
+test_18_op_dsl_budget_and_cross_lineage_knockout (test_hrv_v2.HRV2Tests.test_18_op_dsl_budget_and_cross_lineage_knockout) ... ok
+test_cli_resume_equivalence_and_tamper_rejection (test_hrv_v2.HRV2Tests.test_cli_resume_equivalence_and_tamper_rejection) ... ok
+test_common_bootstrap_across_all_17_arms (test_hrv_v2.HRV2Tests.test_common_bootstrap_across_all_17_arms) ... ok
+test_dissolution_library_bequest_targets_and_no_bequest (test_hrv_v2.HRV2Tests.test_dissolution_library_bequest_targets_and_no_bequest) ... ok
+test_empty_then_genesis_and_conservation (test_hrv_v2.HRV2Tests.test_empty_then_genesis_and_conservation) ... ok
+test_eti_coalition_library_merge_and_share (test_hrv_v2.HRV2Tests.test_eti_coalition_library_merge_and_share) ... ok
+test_repeated_fusion_split_and_orthogonal_supports (test_hrv_v2.HRV2Tests.test_repeated_fusion_split_and_orthogonal_supports) ... ok
+test_stitch_corpus_refactoring_and_mdl_gain (test_hrv_v2.HRV2Tests.test_stitch_corpus_refactoring_and_mdl_gain) ... ok
+test_structural_meta_rule_delayed_credit_and_prune (test_hrv_v2.HRV2Tests.test_structural_meta_rule_delayed_credit_and_prune) ... ok
+test_16d_receptor_decoy_resistance_and_cross_child_gate (test_hrv_v2_1.HRV21Tests.test_16d_receptor_decoy_resistance_and_cross_child_gate) ... ok
+test_18_op_dsl_budget_and_cross_lineage_knockout (test_hrv_v2_1.HRV21Tests.test_18_op_dsl_budget_and_cross_lineage_knockout) ... ok
+test_cli_resume_equivalence_and_tamper_rejection (test_hrv_v2_1.HRV21Tests.test_cli_resume_equivalence_and_tamper_rejection) ... ok
+test_codec_distinct_nesting_and_lineage_encodings (test_hrv_v2_1.HRV21Tests.test_codec_distinct_nesting_and_lineage_encodings) ... ok
+test_codec_round_trip_nested_cross_lineage_and_all_1bit_flips_rejected (test_hrv_v2_1.HRV21Tests.test_codec_round_trip_nested_cross_lineage_and_all_1bit_flips_rejected) ... ok
+test_common_bootstrap_across_all_17_arms (test_hrv_v2_1.HRV21Tests.test_common_bootstrap_across_all_17_arms) ... ok
+test_dissolution_library_bequest_targets_and_no_bequest (test_hrv_v2_1.HRV21Tests.test_dissolution_library_bequest_targets_and_no_bequest) ... ok
+test_empty_then_genesis_and_conservation (test_hrv_v2_1.HRV21Tests.test_empty_then_genesis_and_conservation) ... ok
+test_eti_coalition_library_merge_and_share (test_hrv_v2_1.HRV21Tests.test_eti_coalition_library_merge_and_share) ... ok
+test_fixed_18_ops_baseline_and_exact_sign_test (test_hrv_v2_1.HRV21Tests.test_fixed_18_ops_baseline_and_exact_sign_test) ... ok
+test_repeated_fusion_split_and_orthogonal_supports (test_hrv_v2_1.HRV21Tests.test_repeated_fusion_split_and_orthogonal_supports) ... ok
+test_upward_transmission_receiver_only_no_oracle_and_retry_drop (test_hrv_v2_1.HRV21Tests.test_upward_transmission_receiver_only_no_oracle_and_retry_drop) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 10.287s
+
+OK

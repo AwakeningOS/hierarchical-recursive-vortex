@@ -1,0 +1,53 @@
+{
+  "any_state_clears_threshold": false,
+  "failed_probe_count": 5,
+  "packet_telemetry": {
+    "all_runs_max_bits": 273,
+    "full_v2_1_attempts": 521,
+    "full_v2_1_continuing_failed_attempts": 391,
+    "full_v2_1_crc_valid": 32,
+    "full_v2_1_dropped": 98,
+    "full_v2_1_max_bits": 206,
+    "full_v2_1_median_bits": 62.0,
+    "full_v2_1_min_bits": 46
+  },
+  "probes": [
+    {
+      "child_index": 1,
+      "exhaustive_max_direct_accuracy": 0.94375,
+      "fixed_18_ops_accuracy": 0.94375,
+      "reachable_states_regs_0_6": 13714,
+      "seed": 1
+    },
+    {
+      "child_index": 3,
+      "exhaustive_max_direct_accuracy": 0.94375,
+      "fixed_18_ops_accuracy": 0.94375,
+      "reachable_states_regs_0_6": 13714,
+      "seed": 1
+    },
+    {
+      "child_index": 1,
+      "exhaustive_max_direct_accuracy": 0.94375,
+      "fixed_18_ops_accuracy": 0.94375,
+      "reachable_states_regs_0_6": 13714,
+      "seed": 3
+    },
+    {
+      "child_index": 0,
+      "exhaustive_max_direct_accuracy": 0.94375,
+      "fixed_18_ops_accuracy": 0.94375,
+      "reachable_states_regs_0_6": 13714,
+      "seed": 4
+    },
+    {
+      "child_index": 0,
+      "exhaustive_max_direct_accuracy": 0.94375,
+      "fixed_18_ops_accuracy": 0.94375,
+      "reachable_states_regs_0_6": 13714,
+      "seed": 7
+    }
+  ],
+  "threshold_required": 0.95,
+  "total_reachable_states_enumerated": 68570
+}

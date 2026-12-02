@@ -1,0 +1,12 @@
+{
+  "deterministic_state_replays": 120,
+  "eti_clamps": 3028,
+  "frozen_searches": 43464,
+  "intervals": 360,
+  "part1_sha256": "22a2ec0df3b2aca05dfb3d5bdfcfbaa427ddd504d70cb43a82d79a752a6c3906",
+  "part2_sha256": "9435ad8475c61f53a1c8efb07f821a6ad46f551706da281eb72c82b47411c79a",
+  "prebirth_snapshots": 26,
+  "receptor_decisions": 9464,
+  "runs": 120,
+  "theorems": 6
+}

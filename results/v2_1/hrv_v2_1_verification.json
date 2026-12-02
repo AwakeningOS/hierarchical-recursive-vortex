@@ -1,0 +1,19 @@
+{
+  "ablations_sha256": "6797a826cbbff4afe297fff09adbc4070f546c2afb8a02406c6d8026581cbe4b",
+  "bequests": 1088,
+  "compound_knockouts": 2257,
+  "crc_exact_match_total": 630,
+  "crc_false_accept_total": 0,
+  "crc_messages_verified": 7714,
+  "crc_valid_total": 630,
+  "deterministic_state_replays": 136,
+  "eti_clamps": 4692,
+  "fixed_18_ops_probes_verified": 32,
+  "frozen_searches": 70752,
+  "intervals": 544,
+  "prebirth_snapshots": 26,
+  "receptor_decisions": 14807,
+  "resume_gate_sha256": "3a5e2a65355d41587d1dbec81b171b339dea71eb2d9382aed21b031ca5331d5e",
+  "runs": 136,
+  "version": "2.1"
+}
